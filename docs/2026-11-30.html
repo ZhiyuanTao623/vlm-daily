@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-11-30</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-11-30</h2>
+      <p class="count">6 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.37905v1" target="_blank" rel="noopener">Neurosymbolic disaster assessment from satellite imagery</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-27</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2611.37905v1</span>
+        </div>
+        <p class="authors">Arushi Gupta, Tianyuan Huang, Zhecheng Wang, Joy Hsu, Jiajun Wu</p>
+        <p class="abstract">After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging. Here, we introduce SIREN, a neurosymbolic framework that predicts properties of entities such as buildings and roads from satellite imagery and combines these predictions through explicit reasoning to answer diverse questions. Across 15 disasters spanning six types, SIREN estimates counts more accurately than state-of-the-art remote-sensing foundation models and frontier vision-language models, reducing error by 7.7-28.9% on questions that combine multiple conditions. By reusing intermediate results across questions, SIREN reduces model computation by 4.4-27.7-fold compared with baselines. SIREN also learns effectively from limited annotations and transfers to three disasters without event-specific calibration. Ultimately, SIREN provides an accurate, efficient and flexible approach to disaster assessment.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.37905v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.37905v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.36891v1" target="_blank" rel="noopener">Believing Is Seeing: How Vision-Language Models Decide to Believe an Image</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-27</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Berkeley</span>
+          <span class="arxiv-id">arXiv:2611.36891v1</span>
+        </div>
+        <p class="authors">Vijay Vankadaru, Vasha DuTell</p>
+        <p class="abstract">When responding to a prompt, vision-language models must integrate both text and visual information, along with their priors. When the image contradicts what a model expects to see, the model often decides to answer based on its prior, rather than an answer grounded in the image. We explore how this decision is made in eleven open models across eight different architectures. We measure how strongly the model prefers an image-based answer over a prior-based one, and we intervene on this preference at multiple stages from the input pixels to the output. We find that the decision weighs two independent cues, how clear the image is and how strong the prior is, and that blurring the image lowers a model&#x27;s image reliance whether the prior is weak or strong. Within the image, the aspect that matters most is the object that contradicts the prior. Degrading the contradicting object can change the decision, degrading an equal area elsewhere does not, and restoring the object alone on a blurred image raises a model&#x27;s image reliance. Inside the model, we show that the object&#x27;s evidence moves from the image tokens to the answer position at a characteristic depth, in the second half of the network, where a small set of attention heads write it into the answer. The model uses this pathway whether or not the image conflicts with its prior. Removing the heads hands decisions to the prior, but amplifying them wins back only 12 to 33% of the overridden images, and no edit of a clean input image that we tried raises the image&#x27;s win rate. Prior override therefore arises on the model&#x27;s ordinary pathway for reading images, and our results point to that pathway, not the input image, as the place where a correction must act.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.36891v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.36891v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.36878v1" target="_blank" rel="noopener">HumanVQA: Human Baselines for VQA Under Controlled Viewing Conditions</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-27</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Caltech</span>
+          <span class="arxiv-id">arXiv:2611.36878v1</span>
+        </div>
+        <p class="authors">Raphi Kang, Olivia Wang, Katelyn Haly, Peiyang Song, Hongyi Hu, Shinsuke Shimojo, Pietro Perona</p>
+        <p class="abstract">Vision-Language Models (VLMs) are frequently evaluated on benchmarks, which offer human baselines as a guide. How reproducible are these baselines? We conduct an audit of 101 VQA benchmark reports and find roughly half do not include a human baseline and very few describe the viewing conditions. Further, we show human accuracy can vary greatly based on testing protocol. To address this gap, we introduce HumanVQA, a dataset of human responses collected under controlled viewing conditions. 153 participants completed 35,136 trials on 960 image-question pairs from ten VQA benchmarks, under four conditions that cross image exposure (80 ms or self-paced) with question order (before or after the image), using a mix of binarized and multiple choice options. In parallel we test 20 VLMs on the same visual questions. We find that viewing conditions change human accuracy by as much as 24 percentage points, and that whether a model exceeds humans depends on human evaluation protocol and model architecture. Beyond accuracy, we examine whether humans and models tend to err on the same questions. Dual encoder models share error patterns with participants who glimpse the image briefly, about as much as their accuracy alone predicts - while autoregressive VLMs, on average and most clearly among the more accurate ones, share error patterns with participants who view the image at their own pace. We will release the human responses, model outputs and experiment protocol in the hopes of supporting more reproducible and consistent VLM evaluations.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.36878v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.36878v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.36866v1" target="_blank" rel="noopener">Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-27</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Berkeley</span><span class="school">University of Virginia</span>
+          <span class="arxiv-id">arXiv:2611.36866v1</span>
+        </div>
+        <p class="authors">Zhongyuan Liang, Thomas Hartvigsen, Irene Y. Chen, Ahmed Alaa</p>
+        <p class="abstract">Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding. We thus introduce Modality-Aware Sparse Autoencoders (MA-SAE), an SAE architecture that separates vision-specific, text-specific, and cross-modal features to provide a visual grounding signal for preference labeling. By isolating modality-specific patterns, such as hedging and stylistic scaffolding, MA-SAE learns interpretable cross-modal features from which we derive a grounding score measuring how well a response is supported by the image. Using its grounding score for preference labeling, MA-SAE substantially reduces hallucinations under Direct Preference Optimization (DPO), consistently outperforming LLM-as-Judge and other preference-labeling methods across three MLLM backbones and three benchmarks. The grounding signal further transfers to mDPO and on-policy preference tuning, where MA-SAE achieves strong overall performance. Further analysis shows that MA-SAE learns more coherent and better-aligned cross-modal features than existing SAE baselines, achieving the best performance across five feature-quality metrics. These results show that interpretable cross-modal features can provide a direct signal of visual grounding, offering an alternative to LLM-as-Judge supervision.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.36866v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.36866v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.36436v1" target="_blank" rel="noopener">Learning to Persist in Visual Search</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-26</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Carnegie Mellon</span><span class="school">Princeton</span>
+          <span class="arxiv-id">arXiv:2611.36436v1</span>
+        </div>
+        <p class="authors">Gabriel Sarch, Haoyang Wu, Yipeng Zhang, Linrong Cai, Katerina Fragkiadaki, Danqi Chen, Zhuang Liu</p>
+        <p class="abstract">When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder ones. We find that this plateau is due to models giving up or stopping prematurely after failed exploration, resulting in rollouts with no learning signal. We propose Persistent Exploration, a reinforcement learning method which guides models to continue exploring after unsuccessful attempts, using prior context to inform subsequent exploration. We update the policy to learn from the failed and recovered attempts, and to evaluate when further exploration is needed at test time. On a suite of challenging visual search tasks, encouraging persistent exploration leads to significant gains over standard reinforcement learning and methods that allocate additional independent rollouts to hard tasks. Persistent exploration training improves accuracy on hard VisualProbe problems from 50.0% to 66.0% over standard RL, and outperforms open general reasoners and specialized visual search models of similar size. Our trained models recover more often from failure and are less likely to give confident but incorrect answers prematurely. Our results demonstrate that persistence after failure is itself a powerful learning signal.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.36436v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.36436v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.36163v1" target="_blank" rel="noopener">Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-26</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Berkeley</span>
+          <span class="arxiv-id">arXiv:2611.36163v1</span>
+        </div>
+        <p class="authors">Ziyu Fan, Junming Liu, Dingshuo Chen, Liuji Chen, Junfei Wu, Ximing Bai, Yufu Chen, Yiming Cheng et al.</p>
+        <p class="abstract">Vision-Language Models (VLMs) excel at visual understanding, but still struggle to reason reliably about spatial relationships. Models may capture relevant visual cues while failing to organize them into a coherent spatial representation, limiting their ability to reason reliably about spatial structure. To address this, we propose Constella, a post-training framework that strengthens spatial reasoning through configurational binding. Constella first constructs a privileged teacher context with a joint spatial view and correspondence-aware attention, which organizes local object evidence within a shared spatial frame. It then transfers this capability to the student through on-policy self-distillation, enabling the model to internalize the enhanced spatial reasoning while requiring only the original image at inference. To preserve general capabilities during spatial adaptation, we further introduce gradient decomposition to reduce interference between spatial learning and general capability retention. Finally, we present FineBind, a benchmark tailored for evaluating object-location association and global spatial configurations. Extensive experiments show that Constella consistently outperforms strong baselines across multiple spatial benchmarks with robust out-of-distribution generalization across diverse scenes.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.36163v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.36163v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-11-29.html">&larr; 2026-11-29</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-11-30 09:36 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
