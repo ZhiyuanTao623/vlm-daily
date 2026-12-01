@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-01</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-01</h2>
+      <p class="count">19 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.41772v1" target="_blank" rel="noopener">ConceptBasis</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.LG</span>
+          <span class="school">UW-Madison</span>
+          <span class="arxiv-id">arXiv:2611.41772v1</span>
+        </div>
+        <p class="authors">Xinyun Zhou, Walter Gerych</p>
+        <p class="abstract">The linear representation hypothesis proposes that semantic concepts are encoded as directions in a model&#x27;s embedding space. Directions estimated with linear probes or differences between group means already support useful concept readout, steering, and debiasing. However, directions that work individually need not form a separable, additive coordinate system. Such a coordinate system would make output embeddings natively interpretable and enable more precise test-time interventions. Group-mean-derived directions can be confounded by co-occurring concepts, while directions estimated after controlling for those co-occurrences can still overlap geometrically. We introduce ConceptBasis, which constructs a fixed concept dictionary and dense label matrix, uses joint ridge regression to estimate partial concept effects, and trains lightweight image and text adapters to reduce the remaining overlap while retaining contrastive retrieval. We evaluate direction overlap and class-disjoint compositional retrieval on the THINGS object dataset. Compared with orthogonality training on group-mean-derived directions, ConceptBasis reduces root-mean-square (RMS) overlap from .124 to .057 and raises ten-attribute compositional Recall@5 from .620 to .728, while bidirectional image-text Recall@5 remains virtually unchanged.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.41772v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.41772v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.41308v1" target="_blank" rel="noopener">DiPACT: Distributional Preference Alignment Approach to Continual Quantum Material Characterization</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Utah</span>
+          <span class="arxiv-id">arXiv:2611.41308v1</span>
+        </div>
+        <p class="authors">Sankalp Pandey, Hoang-Quan Nguyen, Thanh-Dat Truong, Tim Faltermeier, Taylor D. Sparks, Mike Kirby, Nicholas J. Borys, Hugh Churchill et al.</p>
+        <p class="abstract">Vision-language models enable instruction-guided localization and recognition of two-dimensional quantum material flakes in microscopy images. Characterizing the atomic layer counts of these flakes is essential for selecting candidates with the desired properties for next-generation device fabrication, but this identification is challenged by similar optical signatures across layer classes and substantial appearance variation within each class. As new materials are introduced, models must learn these subtle visual distinctions while retaining earlier knowledge. Conventional Direct Preference Optimization (DPO) ranks correct and incorrect characterizations individually, without aggregating the same visual distinction across images. We introduce Distributional Preference Alignment for Continual Training (DiPACT), which groups preferences sharing a directed correction and optimizes a smooth minimum of their margins. The objective emphasizes weak comparisons and aligns each group with a frozen reference selected for earlier or newly introduced classes. Our analysis connects the objective to Fisher discrimination under linear-Gaussian assumptions and bounds the loss of previously correct preference rankings under comparison coverage. We also present the Continual Material Annotated Dataset (CoMAt), combining 205,362 expert-reviewed in-house annotations with public microscopy data for layer- and material-incremental evaluation. Experiments demonstrate state-of-the-art continual learning and fine-grained characterization performance among the evaluated methods, with benefits extending to visual recognition beyond the materials domain.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.41308v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.41308v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.40609v1" target="_blank" rel="noopener">Do VLMs Answer Without Looking? Quantifying Language Prior Bias via Shapley Attribution</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Carnegie Mellon</span>
+          <span class="arxiv-id">arXiv:2611.40609v1</span>
+        </div>
+        <p class="authors">Nicholas Mesa-Cucalon, Yinong Oliver Wang, Ting-Yao Hu, Raviteja Vemulapalli, Oncel Tuzel, Nicholas Apostoloff, Jerremy Holland, Fernando De la Torre</p>
+        <p class="abstract">Vision-Language Models (VLMs), despite strong benchmark performance, suffer from an implicit yet critical issue: VLMs can shortcut to answers dictated by language prior statistics rather than the actual visual evidence, a phenomenon known as Language Prior Bias that leads to answers that overlook the visual input and undermines the trustworthiness of VLMs. Existing diagnostic methods detect this bias at the benchmark or modality level, but they do not quantify, token by token, how much each input pulls a prediction toward the language prior. We propose LPB, a Shapley-value-based metric that decomposes each VLM prediction into per-token contributions and scores how much it is driven by text rather than the image. To make LPB computation practical, we also introduce Seq2SHAP, an amortized Shapley estimator for autoregressive VLMs, which is 187x faster than KernelSHAP with little loss in accuracy. We show that LPB negatively correlates with correctness on VLind-Bench-LP at the sample level (Spearman rho=-0.568 pooled across nine VLMs) and signals prior-driven errors (AUROC 0.835 pooled across nine VLMs). Beyond diagnosing, our metric is also actionable as a fine-tuning objective (+4.5% average accuracy gain across eight VLMs) and as inference-time guidance to improve VLMs. Together, LPB and Seq2SHAP make language prior bias measurable for every prediction, without labels, a step toward trustworthy VLMs that answer from what they see, not from their language prior.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40609v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.40609v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.40471v1" target="_blank" rel="noopener">Where Have I Been? Benchmarking Trajectory-Level Spatial Reasoning in Egocentric Walkthroughs</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UNC Chapel Hill</span><span class="school">UC Davis</span>
+          <span class="arxiv-id">arXiv:2611.40471v1</span>
+        </div>
+        <p class="authors">Zizhong Li, Haopeng Zhang, Jiawei Zhang</p>
+        <p class="abstract">Understanding an egocentric walkthrough requires recognizing places across viewpoints, distinguishing repeated visits, and tracking the route between them. However, a correct final answer alone cannot establish whether a model correctly identifies these intermediate facts. To evaluate this trajectory-level spatial reasoning, we introduce Retrace, a benchmark comprising 8,458 multiple-choice questions across seven task types over 153 ScanNet++ walkthroughs. Its core is a shared reference trace that links video frames to human-reviewed places, distinct visits in temporal order, and observed transitions. This reference supports the evaluation of explicit spatial predictions alongside final answers alone, including place reconstruction, routing, and the observations identified as return visits. We also introduce Tracer, a trace-generating baseline that combines appearance, geometry, and camera pose features, using reference trace supervision to predict task-relevant spatial facts before answering. On the scene-disjoint test set, Tracer reaches 56.6% answer accuracy with a 1.7B language model backbone, compared with 49.9% for the best of nine zero-shot general-purpose MLLMs and 49.1% for the best of 3D-aware baselines. Beyond answer accuracy, further analysis on Retrace reveals that correct answers can accompany intermediate reasoning traces with incorrect place or turn sequences, as observed in both Tracer and other baselines.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40471v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.40471v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.40386v1" target="_blank" rel="noopener">SD-Track: Sparse-to-Dense Amodal Fusion for Question-Guided Tracking</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Berkeley</span>
+          <span class="arxiv-id">arXiv:2611.40386v1</span>
+        </div>
+        <p class="authors">Minseon Park, Changwoo Jeon, Jian Kim, Inhong Paek, Jaeyun Shin, Jong Chul Ye</p>
+        <p class="abstract">Spatio-temporal video grounding (STVG) localizes objects in space and time from natural language queries, including direct descriptions and questions that require reasoning over video events. While recent zero-shot approaches use multimodal large language models (MLLMs) to guide visual tracking, trackers that propagate visible masks can underestimate an object&#x27;s full extent under occlusion. We introduce SD-Track, a framework for amodal tracking that fuses sparse MLLM predictions with dense visual tracks. An MLLM identifies the queried objects and creates a shared tracking plan with instance identities, visibility intervals, and initial bounding boxes at reference frames. The plan guides a visual tracker to generate dense trajectories and the MLLM to estimate each object&#x27;s full extent (amodal) at sparse frames. Our fusion combines SAM3&#x27;s consistent tracking with Gemini&#x27;s full extent estimation. It interpolates coordinate corrections from spatially consistent box pairs along dense tracks to account for occluded regions. SD-Track formed the basis of our winning solution in the Grounded VideoQA track of the Fourth Perception Test Challenge at ECCV 2026, where our team achieved first place with a HOTA score of 66.37. SD-Track achieves test-phase HOTA scores of 66.20 on Perception Test Grounded VideoQA and 13.31 on SVAG-Bench, outperforming the compared methods in HOTA. VidSTG results also show substantial improvements over the compared methods. Code and reproduction materials are available at https://github.com/BananaBats/2026-ECCV-Grounded-VQA.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40386v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.40386v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.40293v1" target="_blank" rel="noopener">SteeringFrames: Innocuous Changes that Steer Multimodal Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Caltech</span>
+          <span class="arxiv-id">arXiv:2611.40293v1</span>
+        </div>
+        <p class="authors">Sanzhar Bissenali, Raphi Kang, Georgia Gkioxari</p>
+        <p class="abstract">Content Warning: this research paper includes hostile or harmful model outputs. Multimodal Large Language Models (MLLMs) extend LLMs to vision and audio, but these continuous input channels also expose them to adversarial attacks. We show that tools from mechanistic interpretability can be used to build targeted, innocuous perturbations that steer MLLM behavior. We introduce *SteeringFrames*, which encodes steering vectors into universal picture frames that change only an image&#x27;s border and into short clips prepended to audio, pushing Vision and Audio LLMs toward compliant, evil, or sycophantic personas. Once trained, a frame or clip works zero-shot on unseen images and questions, with no access to model internals at inference. We evaluate on 9 Vision LLMs and 3 Audio LLMs from five model families. Compared with four prior attacks on vision-language models, ours achieves the highest average scores on jailbreaking benchmarks across three model families while altering the image the least. SteeringFrames can be trained to survive naive defenses such as blurring and compression, so removing it costs the defender accuracy on clean inputs. Beyond safety behaviors, magnifying the refusal direction with SteeringFrames cuts accuracy on visual question answering, audio question answering, and speech transcription by 95% on average. SteeringFrames also survives fine-tuning: a sandbagging frame trained on the base model makes its math and coding checkpoints quietly underperform, lowering accuracy by 21-39 points.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40293v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.40293v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.40115v1" target="_blank" rel="noopener">ViRA: Agentic Recovery for Robust Video Understanding under Corruption</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-29</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Carnegie Mellon</span><span class="school">University of Michigan</span>
+          <span class="arxiv-id">arXiv:2611.40115v1</span>
+        </div>
+        <p class="authors">Bryan Gao, Ce Zhang, Bojiang Jin, Weiguo Feng</p>
+        <p class="abstract">Video understanding models have achieved strong performance on clean, high-quality inputs, yet their robustness to real-world video degradations remains underexplored. In practice, videos are frequently affected by blur, noise, low illumination, haze, occlusion, and other spatially or temporally varying degradations that can obscure critical visual evidence and substantially impair downstream reasoning. Moreover, such degradations are often heterogeneous and localized, making uniform restoration both inefficient and potentially unnecessary. We introduce ViRA, a Video Recovery Agent that integrates visual recovery directly into the reasoning process. Rather than blindly enhancing an entire degraded video, ViRA follows a diagnose, restore, then reason paradigm that jointly determines whether recovery is necessary, which restoration tools to invoke, and where in the video each tool should be applied. Conditioned on both the video and the downstream query, ViRA selectively recovers only the temporal regions whose degradation obscures task-relevant evidence, and then reasons over the recovered observation. Across extensive experiments on Video-MME, STAR, and NExT-QA, diverse degradation types, and MLLM backbones, ViRA improves accuracy under corruption by 3.0 points on average and by up to 9.5 points over direct inference. Importantly, these robustness gains do not come at the expense of clean-input performance: ViRA preserves and can even slightly improve accuracy on uncorrupted videos.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40115v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.40115v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.40072v1" target="_blank" rel="noopener">TableLoop: Tabularizing Multimodal Data via Rubric Evolution</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-29</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">University of Michigan</span><span class="school">UMass Amherst</span>
+          <span class="arxiv-id">arXiv:2611.40072v1</span>
+        </div>
+        <p class="authors">Yutong Bi, Carson Dudley, Ege Onur Taga, Xiaofeng Liu, Samet Oymak</p>
+        <p class="abstract">Many prediction tasks depend on information distributed across text, images, and structured measurements. We introduce TableLoop, a flexible framework that connects language and vision-language models with tabular predictors through learned natural-language rubrics, closing the loop between what a model measures and how useful those measurements are for downstream prediction. A frozen scoring model applies each rubric to produce numeric features, while a tabular predictor&#x27;s validation performance and errors guide iterative revisions to the rubric&#x27;s criteria and scoring instructions. The resulting interpretable features are combined with structured measurements for prediction. TableLoop requires no language-model tuning and supports interchangeable scoring models, tabular predictors, and evolution methods. Across nine tasks across clinical risk, persuasion outcomes, essay quality, peer-review, skin-lesion malignancy, and fungal species identity, TableLoop outperforms both structured-data-only prediction and calibrated zero-shot prediction by a larger language or vision-language model in 26 of 27 configurations. TableLoop also outperforms frozen-embedding baselines on 6 of 7 tasks and prompt-optimized direct predictors on all tested tasks. Ablations further demonstrate the value of iterative rubric refinement for downstream tabular prediction. Notably, TableLoop using a smaller open-weight scorer can outperform direct prediction with a frontier model, showing that a smaller model can support stronger predictions when used to extract task-specific features rather than predict the target directly. Beyond prediction, TableLoop produces reusable, interpretable feature tables grounded in real observations, offering a potential source of training and adaptation data for tabular foundation models and an inspectable interface for multimodal-to-table learning.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40072v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.40072v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.39918v1" target="_blank" rel="noopener">Stress-Testing Visual Recognition and Reasoning in the Goldilocks Zone</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-29</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Maryland</span>
+          <span class="arxiv-id">arXiv:2611.39918v1</span>
+        </div>
+        <p class="authors">Naren Sivakumar, Frank Ferraro, Tejas Gokhale</p>
+        <p class="abstract">Evaluation of model robustness operates at two extremes: robustness to small perturbations such as imperceptible adversarial attacks or corruptions and out-of-distribution generalization under large dataset-level shifts. We propose a new paradigm -- the ``Goldilocks Zone&#x27;&#x27; -- that operates between these extremes. Our method starts with test images from existing benchmark datasets, distills them into their core semantics using captioning, and searches for caption perturbations within a perplexity range as a proxy for linguistic plausibility. Using text-to-image generators with these optimally perturbed captions as input, we obtain new datasets containing challenging images to stress-test vision models. By bootstrapping previous edits and compounding additional edits, our approach allows generation of stress-test datasets at multiple depths, thus posing increasing difficulty for downstream models. Comprehensive experiments demonstrate the challenge posed by our automatically constructed stress-tests on visual recognition and reasoning tasks. State-of-the-art models struggle on the Goldilocks stress-tests, with their accuracy of vision models decreasing by $\sim45\%$ on image classification and that of vision-language models by $\sim23\%$ on visual question answering.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.39918v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.39918v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.39740v1" target="_blank" rel="noopener">SpatialProbe: Diagnosing Internal 3D Representations of Vision-Language Models for Fine-Grained Spatial Reasoning</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-29</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Johns Hopkins</span>
+          <span class="arxiv-id">arXiv:2611.39740v1</span>
+        </div>
+        <p class="authors">Jingwen Yang, Yifan Yin, Jianwen Xie, Tianmin Shu</p>
+        <p class="abstract">Current vision-language models (VLMs) achieve strong spatial understanding of what they see, yet fall far behind humans in fine-grained spatial reasoning, which requires imagining beyond what is seen. Inspired by the cognitive reasoning chain in which humans mentally construct a 3D representation of the scene, operate on it, and reason from it for further action, we ask whether VLMs construct, operate on, and use internal 3D representations. Existing benchmarks score only the final outcome, while representation-level diagnostic studies mainly probe object positions in static scenes, leaving open whether these representations are operable at a fine granularity. To this end, we propose SpatialProbe, a representation-level diagnostic framework that follows this cognitive reasoning chain to probe a VLM&#x27;s hidden states in three dimensions (construction, operation, and use) at increasing granularity from position to orientation and geometry. We further build SpatialProbe-Bench, which pairs a diagnostic set that directly evaluates a specific property for fine-grained spatial reasoning in the internal representations with a closed-loop planning set that requires the same reasoning property for success. Our experiments test and analyze a diverse set of VLMs. We find that the finer the 3D property, the earlier the internal 3D representations of VLMs break, both at an earlier step of this cognitive reasoning chain and at an earlier representation along inference from the input to the answer. These findings highlight the importance of operable internal 3D representations for fine-grained spatial reasoning.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.39740v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.39740v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.39519v1" target="_blank" rel="noopener">Omni-modal Compression can be Surprisingly Simple</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-29</span>
+          <span class="cat">cs.LG</span>
+          <span class="school">USC</span>
+          <span class="arxiv-id">arXiv:2611.39519v1</span>
+        </div>
+        <p class="authors">Zhiyuan Liang, Pengcheng Wang, Jianyu Zhang, Jiashu Yang, Wangbo Zhao, Yang You</p>
+        <p class="abstract">Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial inference overhead. Existing compression methods rely on heuristics such as key-frame selection, cross-modal token pairing, and additional scoring passes within the model. However, these procedures also introduce non-negligible bottlenecks that can hinder or even erase acceleration. We revisit if these techniques are necessary through a series of controlled experiments, finding that handcrafted metrics offer no consistent advantage over simple selection guided by the model&#x27;s intrinsic attention saliency. These observations motivate Simple Omni Compression (SOC), a training-free framework that allocates token budgets uniformly across time, retains salient and diverse tokens within each frame, and uses attention from question tokens to refine the visual context at the middle layer. We implement SOC with custom Triton kernels and integrate it with vLLM. Across audio-visual question answering, long-form generation, and multi-turn dialogue, SOC outperforms or matches six state-of-the-art compression methods across token retention ratios from 15% to 45%, with particularly strong performance under aggressive compression. SOC also translates reduced computation into practical acceleration, achieving a 1.66x inference speedup on LongShOT with 30B-A3B model at 35% retention, while more elaborate methods can run slower than the uncompressed model. Our code is available at https://github.com/jerryliang24/Simple-Omni-Compression.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.39519v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.39519v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.39331v1" target="_blank" rel="noopener">Think Before Watching: Planning to Select Frames for Video Understanding</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-29</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2611.39331v1</span>
+        </div>
+        <p class="authors">Heng Yu, Yue Zhao, Mohammad Abbasi, Juze Zhang, Ehsan Adeli</p>
+        <p class="abstract">Video understanding requires models to capture complex spatial and temporal dependencies across long sequences; yet, processing every frame is computationally expensive and often redundant. We present Think Before Watching (TBW), a training-free, planning-guided frame-selection framework that enhances video understanding without modifying the underlying model. Before feeding frames into a vision-language model, an LLM planner sequentially decides which temporal region to inspect next and when to stop. A VLM executor evaluates each proposed region for question-relevant evidence. By thinking before watching the video, our method avoids wasting computation on uninformative segments and focuses processing on useful evidence. TBW is plug-and-play in existing video models without any additional training. Extensive experiments demonstrate that our approach improves accuracy across diverse video-understanding tasks, including long- and short-term reasoning, egocentric and exocentric settings, and both spatial and temporal question types, with the largest gains where the evidence is sparse and must be located. Most notably, Qwen3-VL-32B equipped with TBW achieves an absolute gain of 11.5 points (27.8% relative) on LVBench. At a 0.5-point accuracy drop, the full TBW pipeline reduces effectively processed frames by 23x and doubles throughput relative to dense fixed-FPS sampling. Grid-based frame packing lowers the cost of each observation, while planning reduces the number of observations required.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.39331v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.39331v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.39010v1" target="_blank" rel="noopener">Visual Skill Recertification Across Model Changes</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-28</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UPenn</span>
+          <span class="arxiv-id">arXiv:2611.39010v1</span>
+        </div>
+        <p class="authors">Shengwei Zhang, Shenkang Qian, Haoda Dai, Yuheng Song, Boming Zhang</p>
+        <p class="abstract">Visual skills, programs choosing where a vision-language model looks before clicking, need recertification after model changes. Treating skills as replayable evidence policies, we test replay (the new model re-reads stored views, one request per task) and budgeted re-execution for KEEP/SUSPEND decisions on two desktop grounding benchmarks, with every preregistered maintenance decision frozen before any sealed application was touched. Scope: three models of one provider, two tier changes toward a larger model, one harness, decoding configuration and image contract; cross-family migrations, downgrades and dated snapshots are untested. In this regime skill value changes sign across domains (+10.4 to +17.7 points on ScreenSpot-Pro, -10.4 to 0.0 on our UI-Vision subsample), yet no effect detectably flipped after either model change (post hoc): the comparisons cannot test the case recertification is for. Pooled over skills, replay is close to unbiased where its click agrees with the new model&#x27;s direct click without drift (partly by that cell&#x27;s construction; not per skill), and falls short mainly where the old model&#x27;s zoomed views all missed the target (exploratory). Without flips, fresh-run correction of replay did not pay off: the stratified correction&#x27;s preregistered equal-budget advantage is not shown beyond the realised pool (two-stage resampling: 16 of 16 intervals against competitors include zero; exploratory), is untested beyond our fixed-count allocation, mostly shrinks once history noise is removed (post hoc), and at exact equal cost does not consistently beat uniform re-evaluation (post hoc). Replay alone scored at least as high as every per-skill, fixed-fraction budgeted policy (post hoc): the old decision reached the sealed-test oracle in 3 of 4 settings while pool estimates transferred imperfectly; in the fourth, replay&#x27;s pessimism suspended harmful skills.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.39010v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.39010v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.38978v1" target="_blank" rel="noopener">6px Is Worth a Chinese Character: Context Learning for Visually Ambiguous Symbolic Systems</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-28</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2611.38978v1</span>
+        </div>
+        <p class="authors">Yifan Liu</p>
+        <p class="abstract">Prior work on extremely low-resolution text targets English and other small alphabets, which does not extend to Chinese, whose thousands of characters each pack many strokes into a square cell. We study OCR on Chinese text only 5--7 pixels tall and build TinyHanzi, a benchmark of eight sub-benches from six games where every video keeps native-resolution frames next to the shrunk targets. On it, the best vision-language model reads 47% of the characters at 5px, and super-resolution makes every reader worse. We attribute this to treating the task as open-ended vision: a 6x6 RGB patch has 2^864 values, but the answer is one of about 3,500 characters. We introduce Phrolova-t, which classifies characters into this codebook and decodes with two layers of context: within a sentence, it multiplies the classifier&#x27;s and a language model&#x27;s distributions over the candidate lattice; within a video, high-resolution glyphs teach the low-resolution reader. Phrolova-t reads 84.2% of the characters, 11.3 points above a Qwen3.5-9B LoRA trained on our data (23 at 5px), and is on par with strong VLMs on established benchmarks it never trained on. The benchmark will be released upon copyright authorization; code is at https://github.com/liuyifan22/phrolova_t.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.38978v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.38978v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.38935v1" target="_blank" rel="noopener">PhyScale: Physically Grounded Object Size Correction in Text-to-Image Generation</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-28</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Boston University</span>
+          <span class="arxiv-id">arXiv:2611.38935v1</span>
+        </div>
+        <p class="authors">Lingxiao Li, Ledell Wu, Boqing Gong</p>
+        <p class="abstract">Generated images can appear photorealistic while depicting objects at implausible relative physical sizes. Correcting these errors requires distinguishing physical size from its depth- and pose-dependent appearance. We introduce PhyScale, a framework that formulates size correction as geometric inference and planning, separating physical-size changes from their image-space realization. Using typical real-world object dimensions from a knowledge base and estimated scene geometry, it computes size, depth, and placement commands for an image editor controlled through spatial rotary positional embeddings. To learn the associated appearance changes, we adapt the editor on only 2,468 paired renders from controlled 3D object transformations. The resulting editor outperforms prior geometry-aware editors in target fidelity and identity preservation on real-image edits. Combined with our geometric inference and planning front end, it matches a state-of-the-art VLM-based correction pipeline on GenScale at one-twentieth of the inference cost, and human raters prefer its corrections.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.38935v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.38935v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.38665v1" target="_blank" rel="noopener">Grounding the Ungroundable: Answers, Masks, and Absences in Zero-Shot VQA</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-28</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Utah</span>
+          <span class="arxiv-id">arXiv:2611.38665v1</span>
+        </div>
+        <p class="authors">Md Farhan Ishraq, Didhiti Nahid, Md Farhan Ishmam, Syed Rifat Raiyan</p>
+        <p class="abstract">A hallmark of a deployable vision-language system is that it answers a question about an image, grounds the answer in pixels, and recognizes when the object asked about is absent. The last of these remains fragile in the strongest published systems, which pair one vision-language model with a promptable segmenter and trust that model alone to notice a false premise. We present a zero-shot chain of open-weight models that answers, grounds, and then doubts the premise, and evaluate it on VistaQA, where 27% of questions ask about something absent. Qwen3.6-27B answers and boxes its evidence, SAM3 turns the boxes into masks, a separate Qwen3-VL-8B pass, blind to the answer, checks the premise, and a guarded rule raises under-counted answers. We made all configuration decisions using an external 560-question proxy set and finalized the setup before evaluating VistaQA. With the AWQ build of the benchmark&#x27;s judge, our entry scores 54.65 GROVE (54.43 with the unquantized model) against 45.53 for the best published system (GPT-5.4-Thinking + SAM3), mostly through false-premise questions (75.2 vs. 47.9). The lesson for deployment is that a grounded answering system gains most of its edge by recognizing when there is nothing to ground.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.38665v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.38665v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.38491v1" target="_blank" rel="noopener">Dreaming in Distribution: Understanding the Out-of-Distribution Capabilities of Video Generation Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-28</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UCLA</span>
+          <span class="arxiv-id">arXiv:2611.38491v1</span>
+        </div>
+        <p class="authors">Rohith Peddi, Shravan Shanmugam, Likhitha Pallapothula, Ayush Shrivastava, Parag Singla, Vibhav Gogate</p>
+        <p class="abstract">Video Generation Models (VGMs) synthesize visually plausible motion, yet it remains unclear whether they can accurately continue an observed scene when impending physical cues point toward an unintentional action rather than a routine activity. To this end, we introduce the VeWomOOD Dataset, comprising 1,487 Point of No Return (PNR) frame-annotated videos of real-world unintentional actions. Leveraging this dataset, we systematically evaluate frozen VGMs along two inference-time axes: (1) Denoising Trajectory Steering, in which our proposed training-free module combines enhanced versions of two existing inference-time video generation methods with a novel cross-chunk memory component, MemAlignTTO; and (2) Prompt Conditioning, in which an agentic planning-and-verification framework infers hierarchical MLLM semantic guidance from pre-PNR context. Furthermore, we propose an evaluation framework called VeWomEval that includes (a) a human-annotated dataset (VeWomEval Dataset) for cross-verification with MLLM judges, and (b) a unified tool and skill design (VeWomEval Protocol) for an MLLM judge to select perception evidence and understand generated videos clearly. We make an interesting observation that VGMs without semantic guidance cleverly alter scene dynamics toward routine actions, whereas explicit pre-PNR semantic guidance steers continuations closer to the recorded unintentional actions.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.38491v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.38491v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.38272v1" target="_blank" rel="noopener">Send Probabilities, Not Answers: False Alarms Compound in Multi-Camera VLM Agent Teams</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-27</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">USC</span>
+          <span class="arxiv-id">arXiv:2611.38272v1</span>
+        </div>
+        <p class="authors">Yu Chang, Anzhe Cheng, Jiahao Chen, Shahin Nazarian, Paul Bogdan</p>
+        <p class="abstract">In multi-view scene understanding, multi-agent systems built on vision-language models (VLMs) mostly exchange answers or text reports, and what their agents should communicate as cameras are added remains largely unexamined. We show that with such messages, false alarms compound with every added camera, since any agent&#x27;s mistaken yes can mislead the team. In rendered rooms, a team that trusts any yes falls from 79.9% to 46.6% accuracy on absent objects between 4 and 32 cameras; a stricter prompt, debate, a verifier or an aggregator does not stop the fall. The same model given all views in one prompt, a joint call, shows no such fall. A yes/no answer is the agent&#x27;s probability cut at one half, so the margin between a confident and a marginal yes is gone before the team sees it. Following distributed detection theory, we propose Calibrated Probability Sharing (CaPS), in which each agent sends its probability of yes and the team fuses these probabilities with a threshold fitted for its own size, on labelled scenes or, without labels, on a joint call&#x27;s answers. In the rooms, a CaPS team of 32 cameras reaches 96.6% balanced accuracy and 98.9% accuracy on absent objects, and on object existence across the rooms, ScanNet scans, Argoverse 2 driving scenes and the public 3D-POPE benchmark, pooled over camera counts, CaPS comes within 1.2 points of the joint call for five VLMs and surpasses it for a sixth.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.38272v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.38272v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2611.38264v1" target="_blank" rel="noopener">One Worse Image Flips the Winner: Candidate-Set Sensitivity of Multimodal Judges and Swap-Pair Rewards for Image Generation</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-27</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">USC</span>
+          <span class="arxiv-id">arXiv:2611.38264v1</span>
+        </div>
+        <p class="authors">Yu Chang, Anzhe Cheng, Puquan Pan, Heng Ping, Peiyu Zhang, Shahin Nazarian, Paul Bogdan</p>
+        <p class="abstract">Multimodal large language models judge text-to-image generation, both to pick the best of several samples and to reward the generative model during fine-tuning. Pointwise judging rates each image alone, too coarsely to separate close candidates, whereas listwise judging shows all candidates in one message so that the judge can compare them. We find that adding an image that loses to two candidates, A and B, in two-image comparisons can switch the listwise pick from A to B, an effect we call candidate-set sensitivity. On each of five open-weight judges, such images change the winner in 22-31 percentage points more candidate sets than near-identical copies of one worse image, a control for chance. The flaw also appears among the rollouts of one GRPO group, where exchanging a rollout that loses every comparison changes the listwise pick among the others. To pick better samples and train better generative models with the same judge, we propose Swap-Pair, which keeps the direct comparison of listwise judging but never shows the judge a third image. It asks about each pair in both orders, drops a candidate whenever some rival beats it and also beats every candidate it beats, and ranks the rest by wins. Adding such a candidate thus provably leaves the winner unchanged, and candidate-set sensitivity all but disappears on every judge. In best-of-N selection, the Swap-Pair pick scores higher on HPSv2.1 and under human ratings than the pick of any other way of asking the judge. As the GRPO reward, Swap-Pair trains a better generative model than the pointwise, listwise and one-order pairwise rewards of the same judge, with an HPSv2.1 win rate over the base model 11.4 points above that of the listwise reward. People prefer its images, and the lead is larger after longer training and holds at the batch size of a published configuration, on FLUX.1-dev and on benchmarks that no reward optimises.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.38264v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2611.38264v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-11-30.html">&larr; 2026-11-30</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-01 17:08 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
