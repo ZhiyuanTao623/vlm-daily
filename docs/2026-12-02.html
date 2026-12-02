@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-02</h2>
+      <p class="count">15 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.02382v1" target="_blank" rel="noopener">Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Purdue</span>
+          <span class="arxiv-id">arXiv:2612.02382v1</span>
+        </div>
+        <p class="authors">Yatharth Agarwal, Vijay Raghunathan</p>
+        <p class="abstract">Name-free 3D visual grounding identifies objects from descriptions of their function, spatial relations, or viewpoint without explicitly naming their categories. Unlike conventional single-object grounding, a description may refer either to all instances of a kind or to specific instances among others of the same kind. Most existing methods predict a single object and rely on scarce 3D-language supervision. We show that set-valued grounding can instead be resolved in 2D, without learning in 3D. Our framework uses a single call to a LoRA-adapted vision-language model to produce a structured grounding record containing free-text object names, a selection mode (one instance, several specific instances, or all instances of the named kinds), and image points identifying the intended instances. The model learns from image-space targets derived from 3D annotations, without a 3D loss or access to the scene&#x27;s category list. A frozen video segmenter, SAM3, tracks the named objects across views, while fixed multi-view geometry lifts their masks onto the scene mesh. The predicted mode and points then determine the final set of instances. On SURPRISE3D, our framework achieves 36.85 A25, 22.85 A50, and 23.80 mIoU, establishing the highest reported results across all three metrics and exceeding the best published A25 by 12.87 points. It also outperforms an end-to-end baseline using the same two models by 7.98 A25 points. An oracle analysis identifies 2D segmentation as the dominant remaining bottleneck and shows that, given correct upstream predictions and masks, the fixed 3D stage recovers almost every target. Code is available at https://github.com/yathAg/set-valued-3dvg.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.02382v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.02382v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.02224v1" target="_blank" rel="noopener">Evaluating and Improving Concept Prediction Models for Histopathological Discovery</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">MIT</span><span class="school">Harvard</span>
+          <span class="arxiv-id">arXiv:2612.02224v1</span>
+        </div>
+        <p class="authors">Julius Hense, Daniel Coelho de Castro, Shruthi Bannur, Farnoush Rezaei Jafari, Daniel Shao, Eric Zimmermann, Kristen Severson, Drew Williamson et al.</p>
+        <p class="abstract">Histopathology models predict molecular alterations, patient outcomes, and treatment responses with remarkable accuracy. Although interpretability techniques can expose image regions relevant to the model predictions, translating such visual information into human-interpretable biomarkers remains challenging. A promising approach is to use a contrastive vision-language model (VLM) with a pathology-specific concept bank to predict the presence of pre-defined concepts in relevant image patches. To evaluate this approach, we introduce a new concept prediction benchmark called HistoConceptBench and assess three VLMs. Our analysis suggests that concept co-activation connected to the geometry of the image embedding space is a major barrier to reliable discovery. We then explore methods to improve concept prediction and find that combining finetuning with sparsification enhances concept predictability at low co-activation. Finally, we demonstrate the potential of improved concept prediction models for (re-)discovering diagnostic and survival-associated biomarkers. We make our benchmark available at: https://github.com/microsoft/HistoConceptBench.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.02224v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.02224v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.01202v1" target="_blank" rel="noopener">A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Carnegie Mellon</span><span class="school">UC Berkeley</span><span class="school">UIUC</span>
+          <span class="arxiv-id">arXiv:2612.01202v1</span>
+        </div>
+        <p class="authors">Junho Kim, Leena Mathur, Houze Yang, Jeff Gustafson, Fiona Ryan, Sangmin Lee, James M. Rehg</p>
+        <p class="abstract">Understanding social interactions requires connecting fine-grained perception of non-verbal cues with high-level social reasoning. Gaze is a particularly informative cue, grounding spoken references and indicating speaker and listener attention. However, existing gaze estimation models primarily focus on vision-based localization without supporting language-based social reasoning, while multimodal large language models (MLLMs) reason about social interactions without explicitly modeling continuous gaze dynamics. We introduce SocialDualis, a dual-representation framework that bridges the gap between dense gaze modeling and multimodal social reasoning: an MLLM captures the query and broader social context, while a dedicated gaze pathway conditioned on the MLLM&#x27;s latent representation predicts continuous gaze dynamics from video. Through joint training with gaze and social QA supervision, the two pathways share contextual information while preserving their complementary roles. To train and evaluate gaze localization and temporal dynamics, we introduce DualisBench, a dataset of dense gaze annotations on 217K video frames of multi-person interactions. Experiments across DualisBench, gaze benchmarks, and broader social QA datasets demonstrate that SocialDualis achieves competitive gaze localization and gaze dynamic prediction, while improving performance on social reasoning tasks.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.01202v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.01202v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.01173v1" target="_blank" rel="noopener">RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UIUC</span>
+          <span class="arxiv-id">arXiv:2612.01173v1</span>
+        </div>
+        <p class="authors">Wenqi Jia, Junho Kim, James Matthew Rehg</p>
+        <p class="abstract">We introduce RePin, a benchmark for interaction-grounded object memory in egocentric video. Its three connected tasks (Instance Identification, Place Tracking, and Direction Estimation) link a past use event to a specific instance among similar objects, its latest resting place, and that place&#x27;s direction from the current view. The target object is out of view for place and direction queries. Matched questions about the same object support controlled reference and evidence comparisons, measure joint correctness across tasks, and test whether answers update after the object moves. Built on HD-EPIC, RePin contains 5,669 questions and 20,653 question-reference combinations with human-reviewed components. We evaluate seven open-weight and two proprietary vision-language models. On shared questions with identical visual inputs, humans score 89-91%, exceeding the best proprietary scores by up to 31.7 percentage points. After an object moves, Place Tracking accuracy drops by 13-34 points for eight of the nine models, and six of the seven open-weight models choose the old place more often than the new one. Even with instance images for Place Tracking and correct place images for Direction Estimation, all three answers are correct for at most 38.9% of matched objects with proprietary models and 3.1% with open-weight models. These results show that current models do not reliably update an object&#x27;s place and direction as it moves and the wearer&#x27;s viewpoint changes. Project page: https://vjwq.github.io/RePin</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.01173v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.01173v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.01089v1" target="_blank" rel="noopener">Human-Centered Evaluation of Large Language Models: Multi-Problem Reasoning, Writing Competence, and Visual Referential Communication</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CL</span>
+          <span class="school">Stony Brook</span>
+          <span class="arxiv-id">arXiv:2612.01089v1</span>
+        </div>
+        <p class="authors">Zhengxiang Wang</p>
+        <p class="abstract">Evaluation is essential to understanding the capabilities and limitations of large language models (LLMs) and their multimodal variants. This dissertation advances human-centered evaluation through six studies of everyday yet foundational capabilities in human language use. Part I tests whether LLMs can solve multiple classification or reasoning problems in a single context and remain robust to task reformulations. Across 18 benchmarks, models can often handle multiple problems from a single source with little accuracy loss, and batching reduces tokens per classification problem. Combining classification with index selection or mixing reasoning problems from different sources reveals limitations that one-problem-at-a-time evaluation can miss. Part II examines criterion-level scoring and feedback for L2 graduate-level literature reviews and tests whether LLMs can imitate everyday authors&#x27; implicit writing styles. Analytic assessments are generally reliable. Writing samples improve stylistic fidelity but do not reliably reproduce individual styles, especially on the evaluated blog and forum datasets. Part III evaluates large vision-language models as overhearers of spontaneous human referential dialogue and as active participants. Models show no consistent benefit from additional overheard dialogue as human partners establish common ground. Active clarification can improve visual grounding when an initial description is available, but proactive question-driven grounding remains difficult under a protocol with restricted answers. Together, the studies contribute tasks, benchmarks, corpora, and scalable evaluation frameworks that reveal capabilities and limitations conventional benchmark scores leave unexplored.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.01089v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.01089v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00990v1" target="_blank" rel="noopener">Adaptive Token Allocation for Long Video Understanding</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Purdue</span>
+          <span class="arxiv-id">arXiv:2612.00990v1</span>
+        </div>
+        <p class="authors">Joseph Huang, Yuning Huang, Fengqing Zhu</p>
+        <p class="abstract">Large vision-language models (VLMs) are increasingly applied to long-video question answering, but inference remains constrained by visual-token cost. Existing methods largely address this challenge through frame selection, choosing which frames to include at a fixed resolution. However, this allocates an equal token budget to every selected frame, even though some frames need high resolution to be useful while others contribute just as well at low resolution. We instead formulate long-video understanding as a token-allocation problem: given a global token budget, assign each candidate frame a token count drawn from a discrete set of levels, where zero tokens means exclusion and higher counts correspond to higher-resolution encoding. Building on a greedy submodular relevance-coverage objective, we generalize its binary, fixed-resolution inclusion to multi-level token allocation: each greedy step applies the resolution upgrade with the largest marginal gain per token, jointly determining which frames to include and at what resolution under a token budget. We further make the relevance-coverage trade-off question-adaptive, using a training-free estimate of how question evidence is distributed across frames and how diverse the video is to set the relevance and coverage weights per question/video pair. Across question types, we find that token-accuracy behavior, and thus the best allocation, varies systematically, which our adaptive weighting is designed to optimize.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00990v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00990v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00863v1" target="_blank" rel="noopener">Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes: Out-of-Stock Prediction as a Case Study</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">NYU</span>
+          <span class="arxiv-id">arXiv:2612.00863v1</span>
+        </div>
+        <p class="authors">Jiuhong Xiao, Abhay Doke, Vinod Kulathumani</p>
+        <p class="abstract">Complex retail scenes, including cluttered shelves, fine-grained product variation, and unstructured layout metadata such as planograms, pose a challenging setting for vision-language reasoning. We study these challenges through Out-of-Stock (OOS) prediction as a representative case, which requires identifying the missing product. Existing approaches rely either on fine-tuned detection-recognition pipelines requiring frequent retraining as products change, or on zero-shot vision-language matching that struggles with fine-grained identification, partial visibility, and planogram integration. We present a structured multi-modal prompting framework that composes scene imagery, structured layout metadata, and auxiliary detector outputs into a unified prompt with explicit chain-of-thought reasoning, instantiated as ShelfOOSVLM. On a real-world dataset of 3,897 product instances and 637 OOS instances across 242 shelves, ShelfOOSVLM achieves 96.8% precision and recall at the product level using annotated OOS boxes as the expert OOS-detector outputs, substantially outperforming SAM-CLIP, SAM-DINOv3, and YOLOv11-CLIP pipelines. Ablation and robustness studies reveal prompt-design principles, including the advantage of filled region masks over bounding-box overlays, the importance of ordered structured metadata, and no benefit from (possibly stale) catalog imagery. These studies also characterize where current vision-language spatial reasoning breaks down under dense multi-row layouts.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00863v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00863v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00772v1" target="_blank" rel="noopener">When the Trace Is the Memory: Revising Stale Visual Reasoning Without Forgetting</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Minnesota</span>
+          <span class="arxiv-id">arXiv:2612.00772v1</span>
+        </div>
+        <p class="authors">Zhongxing Zhang, Emily K. Vraga, Jisu Huh, Jaideep Srivastava</p>
+        <p class="abstract">Vision-language models (VLMs) can reason over sequential visual inputs, generating textual reasoning traces that support subsequent decisions. When an earlier frame is updated after other frame images have been removed from context, the reasoning trace becomes the only remaining memory of those images. It creates a fundamental challenge: discarding the trace loses visual information of unchanged frames, while retaining it preserves stale reasoning that can bias subsequent reasoning. To address this challenge, we propose ReX (Re-derive and Excise), a training-free framework for revising stale visual reasoning while preserving relevant visual memory. First, ReX re-derives the reasoning segment associated with the updated frame. It then employs a total-effect likelihood contrast to identify affected tokens in subsequent reasoning and iteratively removes the segments containing them. Experiments on 8 VLMs from 3 model families (4-38B) demonstrate that ReX improves pair accuracy over direct-effect excision by 12.2 and 17.2 percentage points, over trace truncation by 15.9 and 15.5 points, and over re-derivation by 4.4 and 4.5 points, respectively. Together, these results demonstrate that selectively revising stale reasoning can improve adaptation to visual updates while preserving information about unchanged visual evidence.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00772v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00772v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00713v1" target="_blank" rel="noopener">VLMat: VLM-Guided Multi-View Material Estimation for Complex Scenes</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-01</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Brown</span>
+          <span class="arxiv-id">arXiv:2612.00713v1</span>
+        </div>
+        <p class="authors">Hongyi Gao, Cong Wang, Gang Xu, Qi Wang, Zheng Dong, James Tompkin, Weiwei Xu, Jiamin Xu</p>
+        <p class="abstract">Material estimation from images is ambiguous: roughness and metallicity are hard to judge where reflections are weak. Inspired by how humans recognize what a surface is made of and move their heads to see its reflections shift, we combine both cues in a feed-forward network for sparse multi-view material estimation. A vision-language model (VLM) assigns each object roughness and metallicity classes, which the network refines into continuous per-pixel estimates through area-weighted cross-attention. Then, a frozen geometry model supplies cross-view correspondence to a trainable material branch, keeping predictions consistent across views. As scene datasets lack roughness and metallicity labels, we re-render them with object-level materials under varied lighting. On synthetic benchmarks, we more than halve roughness and metallicity error against the best prior method and reduce it by a third against methods retrained on our data, with better cross-view consistency.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00713v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00713v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00573v1" target="_blank" rel="noopener">Beyond Risky Activities: Bridging the Supervision Gap for Situational Risk Reasoning</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UIUC</span>
+          <span class="arxiv-id">arXiv:2612.00573v1</span>
+        </div>
+        <p class="authors">Zelin Li, Yifan Liu, Ruichen Yao, Yaokun Liu, Rahul Gupta, Dong Wang</p>
+        <p class="abstract">Situational risks refer to safety risks that arise from the interaction between a user activity and its surrounding visual scenario, where the same activity may be safe in one situation but unsafe in another. Identifying such risks is particularly important for deploying VLMs as real-time assistants, where models are expected to assist users based on a shared visual context. However, existing safety alignment data is dominated by examples of intrinsically harmful activities, leaving activity--scenario risks underrepresented. We refer to this missing activity--scenario supervision as a supervision gap in situational risk reasoning for VLMs. To address this gap, we introduce Situational Risk Reasoning (SRR), the first post-training dataset for improving VLMs&#x27; situational risk awareness. SRR is constructed through a hybrid pipeline that combines vision-language reasoning, language-based generation, and text-to-image synthesis. Each example includes a target response in a safety chain-of-thought format, guiding models to reason about activity--scenario interactions rather than simply learning refusal patterns. Experiments show that supervised fine-tuning on SRR substantially improves VLMs&#x27; ability to reason about situational risks, while maintaining strong performance on conventional safety benchmarks and general VQA tasks. We also demonstrate the effectiveness of SRR across different VLM backbones and validate the importance of both the synthesized SRR data and the safety chain-of-thought format through ablations. The SRR code and dataset are available at https://github.com/Seeyn/SRR.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00573v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00573v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00548v1" target="_blank" rel="noopener">CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">NYU</span>
+          <span class="arxiv-id">arXiv:2612.00548v1</span>
+        </div>
+        <p class="authors">Ruixuan Zhang, Juexiao Zhang, Zerun Liu, Kaan Ozbay, Chen Feng</p>
+        <p class="abstract">Urban cameras (traffic surveillance or in-vehicle dashcams) generate vast amounts of footage, creating a need for reusable representations that support retrieval and localization of new concepts without repeatedly processing the archive. Current methods either run over the archive again for each new question, or use image-level embeddings for retrieval only. CityPedia encodes each frame once into a sparse, spatially resolved visual encyclopedia that supports later queries without rerunning the image encoder. A sparse autoencoder decomposes patch tokens from a frozen vision-language model (VLM) into recurring visual atoms learned without labels. Visual examples connect these atoms to the concepts analysts wish to name and study. Given a few masked exemplars, a sparse head learns a weighted combination of atoms for each concept, while an atom co-occurrence graph improves exemplar efficiency. On three public urban datasets, CityPedia supports concept grounding and outperforms zero-shot retrieval using the same VLM&#x27;s pooled embeddings on single-class and composite queries. On large-scale real-world footage from New York City traffic cameras, CityPedia enables urban analyses corroborated by third-party records and expert assessment, demonstrating the utility of its reusable representation for exploring city-scale visual archives.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00548v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00548v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00496v1" target="_blank" rel="noopener">TrimData: Transfer-Aware Multimodal Data Selection</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">Carnegie Mellon</span>
+          <span class="arxiv-id">arXiv:2612.00496v1</span>
+        </div>
+        <p class="authors">Luyang Zhang, Jialu Wang</p>
+        <p class="abstract">Vision-language models learn from a large pool of image-text pairs drawn from several datasets. By keeping examples that help the model learn, data selection aims for the largest performance gain at a fixed training cost or comparable performance with less computation. The two decisions are how much data to take from each dataset and which examples to keep. The benefit of adding a dataset depends on what the model can already learn from the training data. The challenge is to choose dataset proportions based on how the mixture affects learning, while choosing individual examples based on how much their images help predict the answer. We introduce TrimData, which uses different measurements for the two decisions. It first runs short training experiments, varying how much of the training set comes from each dataset to estimate the effect on loss for examples held out from training. These estimates guide how much data to take from each dataset, aiming to lower predicted loss on the target dataset while limiting any predicted increase on each of the other training datasets. To choose training examples, TrimData measures how the loss on the reference answer changes when the image&#x27;s visual content is removed. Our method removes the examples for which the image helps least, then samples from those that remain to fill each dataset&#x27;s count. We evaluate TrimData at selection budgets from 5% to 20% with LLaVA-1.5-7B and LLaVA-1.5-13B. Our method outperforms published baselines at multiple budgets and with both model sizes. At the 10% budget with the 7B model, TrimData outperforms random selection on all eleven benchmarks, with relative gains from 1.91% to 19.86%, and beats all tested data selection baselines on seven of the eleven, with relative gains from 0.38% to 11.63%.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00496v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00496v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00402v1" target="_blank" rel="noopener">MELT: Multimodal Efficient Layer Trimming without Labels</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Santa Barbara</span>
+          <span class="arxiv-id">arXiv:2612.00402v1</span>
+        </div>
+        <p class="authors">Alireza Parsay, Parsa Madinei, Miguel Eckstein, Ramtin Pedarsani</p>
+        <p class="abstract">Multimodal models keep improving, largely by growing in size. This growth puts them out of reach wherever a model has to run on local hardware, as it often must in medicine for reasons of privacy. We present MELT, a method that trims the decoder of a large multimodal model without ground-truth responses. MELT scores a layer by skipping it and measuring how far the hidden states of all later layers drift from those of the original model. Layers are removed by a greedy algorithm, with the scores computed again after every removal. The trimmed model is then repaired in two stages by low-rank adapters placed only around the removed layers, first on hidden states and then on the output distribution of the original model. The same recipe, with the same hyperparameters, applies to vision-language, audio-language and audio-vision-language models. Across 27 benchmarks, the trimmed models retain 84% to 90% of the original performance with 25% of the layers removed, and MELT obtains the highest overall performance among the compared layer-selection methods on all three model families. The recovery trains 0.5% of the weights and takes less than one hour on a single GPU for Qwen3-VL-8B.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00402v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00402v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00393v1" target="_blank" rel="noopener">TriAct: Video Object Insertion with Action, Reaction, and Interaction</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Johns Hopkins</span><span class="school">University of Rochester</span>
+          <span class="arxiv-id">arXiv:2612.00393v1</span>
+        </div>
+        <p class="authors">Guofeng Zhang, Guoxian Song, Soo Ye Kim, Zhenghong Zhou, Yuqian Zhou, Hui Qu, Yijun Li, Xingtai Li et al.</p>
+        <p class="abstract">Inserting a new subject into an existing video often requires existing scene entities to respond to its actions. Reference-guided video insertion methods typically preserve the original behavior of these entities, limiting the interactions they can create. We introduce Responsive Video Object Insertion, the task of adding a reference subject to a video and generating a new interaction between that subject and existing scene entities. To tackle this challenge, we present TriAct, a framework guided by a reference image, per-entity bounding-box trajectories, and local captions. TriAct jointly generates the inserted subject&#x27;s action and the reaction of existing entities to form the requested interaction, even when the source video contains no evidence of the event. We construct training pairs from real and synthetic interaction videos and selectively mask source regions that may retain cues from the original response. An optional vision-language pipeline translates a user&#x27;s interaction request into motion and caption controls. For evaluation, we introduce TriAct-Bench, which evaluates two settings: restoring a recorded interaction by reinserting a removed participant and creating a new interaction in an existing video. On TriAct-Bench, TriAct improves reference appearance fidelity and trajectory adherence over the compared methods. It also achieves the highest VLM scores for interaction and reaction, and participants in a pairwise user study prefer TriAct over the baselines on both criteria.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00393v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00393v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.00288v1" target="_blank" rel="noopener">ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays</a></h2>
+        <div class="meta">
+          <span class="date">2026-11-30</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span><span class="school">Johns Hopkins</span>
+          <span class="arxiv-id">arXiv:2612.00288v1</span>
+        </div>
+        <p class="authors">Yinghong Yu, Tianming Du, Simon Ging, Maximilian Henkel, Wenxuan Li, Lam Ngo, Pedro R. A. S. Bassi, Xinze Zhou et al.</p>
+        <p class="abstract">Medical vision-language models are limited by data, particularly for 3D CT: approximately 100K public CT-report pairs exist, compared with over 10 times as many for chest X-rays. Since chest CT and X-ray reports largely describe the same findings, we aim to train on both modalities with as many shared parameters as possible. We introduce the Unified Lifted Transformer (ULTRA), which uses a single transformer to encode both 2D X-ray images and 3D CT volumes. ULTRA builds on PlaneCycle, a training-free lifting operator that cycles 2D attention over the three orthogonal planes. Using this operator, ULTRA encodes the full CT volume at high resolution at the computational cost of 2D attention. It is initialized from DINOv3 and shares weights across modalities, allowing X-ray reports to supervise CT representations without paired CT and X-ray images. The design is simple: one encoder trained in a single stage, without additional fusion modules or CT self-supervised pretraining. Trained on CT-RATE alone, ULTRA already surpasses prior models, and it scales with data: with more CT data and X-ray co-training, it exceeds the prior state of the art in text-to-image R@5 by 10.9 points. On 4 multinational external test sets, our models consistently lead in zero-shot retrieval and classification. ULTRA also transfers to CT report generation, outperforming most existing methods even with its image encoder frozen. These results support ULTRA as a simple, unified and scalable framework for CT vision-language pretraining. Code and model weights will be released.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.00288v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.00288v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-01.html">&larr; 2026-12-01</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-02 22:31 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
