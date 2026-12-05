@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-05</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-05</h2>
+      <p class="count">7 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.06066v1" target="_blank" rel="noopener">EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-03</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2612.06066v1</span>
+        </div>
+        <p class="authors">Mohammad H. Abbasi, Gustavo Chau Loo Kung, Ehsan Adeli</p>
+        <p class="abstract">Strong multimodal models often struggle to answer difficult neuroimaging questions directly from MRI. We show that these failures are not simply explained by a lack of predictive signal: on the same controlled task, an end-to-end CNN reaches 0.962 balanced accuracy and a Qwen2.5-VL post-projector linear probe reaches 0.897, while direct generation is at chance (0.333) and rises only to 0.743 after language-side fine-tuning. We then evaluate nine frontier and open-weight multimodal models with and without quantitative measurement tools. On the hardest questions (L3), Tool-OFF accuracy ranges from 36.4% to 56.4%; four frontier models improve significantly with tools, reaching 75.6% to 80.0%, while other models improve little or degrade, showing that tool access alone is insufficient. We introduce EVA-Reason, a framework for learning adaptive evidence acquisition in neuroimaging. We construct multi-step evidence-seeking trajectories using Claude Sonnet 4.6 and Gemini 2.5 Pro and use them to fine-tune a 3B VLM. On held-out questions drawn from NeuroQA, under normalized exact-match scoring, EVA-Reason achieves 96.4% overall accuracy and 89.3% L3 accuracy. A matched static control supplied upfront with a prespecified relevant-evidence set reaches 94.6/88.9%; EVA-Reason reaches the same L3 accuracy without any prespecified mapping, exceeds a trained one-shot selector by 6.7 L3 points, and transfers without retraining to question forms absent from training (71.3% vs. 39.6% for answer-only supervision). Under zero-shot exact match, EVA-Reason reaches 89.3% L3 versus 80.0/79.6/79.1% for Sonnet 5/Gemini 2.5 Pro/GPT-5.5; with three demonstrations and option-prefix scoring, the gaps to Sonnet 5 and GPT-5.5 are not significant. EVA-Reason requires no frontier-model calls at inference and runs locally on a single GPU.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.06066v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.06066v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.05897v1" target="_blank" rel="noopener">Counterfactual First-Success Injection for Text-to-Image Diffusion RL</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-03</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UCLA</span>
+          <span class="arxiv-id">arXiv:2612.05897v1</span>
+        </div>
+        <p class="authors">Hayeon Jeong, Jong-Seok Lee, Cho-Jui Hsieh</p>
+        <p class="abstract">Group-relative reinforcement learning (RL) has been widely used to post-train text-to-image models. These methods sample multiple images for one prompt and learn from differences in their rewards. For text-image alignment, the reward often comes from a vision-language model (VLM) judge that checks each requirement of the prompt. However, when no image satisfies a requirement, that requirement provides no learning signal, and the model rarely produces a first satisfying image on its own. We observe that the model itself can satisfy many such requirements when it samples with guidance whose negative prompt is a counterfactual partner that differs from the prompt only in the failed requirement. We therefore propose Counterfactual First-Success Injection (CoFI). When no image satisfies a requirement, CoFI generates additional images using the partner as the negative prompt and injects only those that satisfy the requirement into the group. CoFI trains on these images with DiffusionNFT, replaying them when the same failure recurs and giving full credit to images that satisfy every requirement. From the prompt alone and without guidance, the trained model satisfies held-out requirements of this kind on 43.9% of images, compared with 39.8% for DiffusionNFT. Its images also satisfy more of the prompt&#x27;s requirements, with similar image quality. It outscores DiffusionNFT on GenEval, DPG-Bench and Arena-T2I Hard, whose prompts it never trained on.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.05897v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.05897v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.05544v1" target="_blank" rel="noopener">MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-03</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">USC</span>
+          <span class="arxiv-id">arXiv:2612.05544v1</span>
+        </div>
+        <p class="authors">Jinyi Ye, Sunav Choudhary, Ishita Dasgupta, Mustafa Doga Dogan</p>
+        <p class="abstract">Synthetic audiences built on large language models (LLMs) can complement human research in marketing, yet it remains unclear what kinds of human data and how much are needed for faithful simulation. We study this question by building MarketingSynth, a matched human-synthetic framework that systematically tests the role of human data in persona grounding, response process elicitation, and population calibration. Using 1,051 human survey records across 39 software marketing creatives and synthetic responses from two multimodal LLMs, we identify distinct roles for human data across three levels of fidelity: context-relevant behavioral attributes improve individual fidelity (from r = .067 with demographics alone to r = .489); intermediate constructs support the diagnosis of process fidelity through construct-outcome relationships; and small human samples (25-200 respondents) calibrate compression and distortion in population estimates. We discuss these results and provide a practical guide for grounding and calibrating synthetic audiences with human data.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.05544v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.05544v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.05394v1" target="_blank" rel="noopener">CellFluent: Unifying Cell Image Understanding and Generation</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-03</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2612.05394v1</span>
+        </div>
+        <p class="authors">Mingyu Li, Dongxia Wu, Yuhui Zhang, Samantha Mutiti, Serena Yeung-Levy, Emma Lundberg, Emily B. Fox</p>
+        <p class="abstract">Understanding observed cellular phenotypes and generating morphological responses to perturbations are intrinsically linked tasks in microscopy, yet existing models that generate cell images under perturbation map the perturbation identity directly to pixels. This leaves morphological changes entangled in model weights and limits generalization to unseen perturbations. We introduce CellFluent, a unified mixture-of-transformers model that integrates microscopy visual question answering (VQA), localization, and perturbation-conditioned generation, enabling understanding to guide generation both implicitly and explicitly. Implicitly, a two-stage adaptation strategy that learns VQA and localization before generation empirically improves generation quality. Explicitly, we route generation through a text phenotype---an interpretable description of expected morphological changes. This decouples unseen perturbation prediction into reasoning and rendering: simply retrieving descriptions from similar seen compounds improves unseen generation without retraining. Across benchmarks, CellFluent rivals a dedicated understanding specialist (+11.3 GRIT in localization) while setting a new state of the art in generation, cutting FID by 62% (seen) and 30% (unseen) and raising unseen mechanism-of-action (MoA) macro-F1 by 8.7 points over prior methods.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.05394v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.05394v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.04991v1" target="_blank" rel="noopener">SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-03</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2612.04991v1</span>
+        </div>
+        <p class="authors">Yasamin Medghalchi, Ali Balapour, Mohammad Asadi, Moein Heidari, Faraz Hach, Ilker Hacihaliloglu</p>
+        <p class="abstract">Vision-language models (VLMs) have shown promising performance in ultrasound understanding, yet existing benchmarks primarily assess categorical recognition and reasoning, leaving their quantitative measurement capabilities largely unexplored. We introduce SonoMeasure, a benchmark comprising 33,577 ultrasound images from 22 public datasets and 140,552 continuous question-answer pairs. SonoMeasure evaluates two complementary task families: radiomic-style lesion quantification, covering geometric and regional intensity-based features, and anatomical biometry across diverse clinical applications. To investigate the role of localization in quantitative measurement, we evaluate each question with and without expert-provided spatial guidance (segmentation masks or measurement overlays). Across 15 general-purpose and medical VLMs, spatial guidance substantially improves geometric quantification for stronger models, reducing GPT-6-Sol&#x27;s geometry error from 23.0% to 4.5%, while intensity-based errors remain largely unchanged. Medical domain adaptation provides inconsistent benefits, and models frequently produce prompt-driven numerical defaults rather than image-grounded estimates. These findings reveal that accurate localization does not necessarily translate into reliable quantitative measurement, particularly for regional intensity statistics, highlighting persistent limitations in VLMs&#x27; quantitative ultrasound understanding. Data and code will be publicly released.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.04991v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.04991v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.04843v1" target="_blank" rel="noopener">EchoRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-03</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UPenn</span>
+          <span class="arxiv-id">arXiv:2612.04843v1</span>
+        </div>
+        <p class="authors">Yuyan Ge, Kaleab A. Kinfu, Benjamin D. Haeffele, Mateo Sarmiento Bustamante, Hamed Tavolinejad, Julio A. Chirinos, René Vidal</p>
+        <p class="abstract">Echocardiography (cardiac ultrasound, echo) is central to assessing cardiac structure and function. Interpreting an echo study is complex and labor-intensive, as it requires integrating 50-100 videos and still images acquired from different views and modalities, extracting hundreds of clinical findings, and writing a comprehensive clinical report. Automating this process could reduce clinician workload, but existing approaches either predict a limited set of findings or generate free-text reports directly from visual features, without an explicit interface for verifying clinical claims. We present EchoRG, an anatomy-aware framework for multi-view echocardiographic interpretation and findings-grounded report generation. EchoRG represents a study as a collection of heterogeneous visual files and uses learnable anatomical structure tokens with a soft view-anatomy prior to aggregate relevant evidence across views. It predicts 604 fine-grained clinical findings, an order of magnitude more than existing echocardiography models, and conditions report generation on these predictions. On 10,351 in-house studies, EchoRG achieves the highest AUROC on 23 of the 24 binary findings shared with echo-specific models and the lowest error on all 11 shared measurements, while other vision-language models remain near chance (mean AUROC $\leq$ 0.60 vs. 0.85 over 170 findings). On 7,073 external MIMIC-IV-Echo studies, EchoRG achieves the highest mean AUROC on shared findings. These results demonstrate EchoRG&#x27;s potential for comprehensive and clinically interpretable echocardiographic analysis. Code is available at https://github.com/Glourier/EchoRG.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.04843v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.04843v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.04747v1" target="_blank" rel="noopener">EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-02</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Michigan</span><span class="school">UC San Diego</span>
+          <span class="arxiv-id">arXiv:2612.04747v1</span>
+        </div>
+        <p class="authors">Yuhong Zhang, Ye Tian, Guanhua Chen, Anthony L. Hu, Tiantian Xie, Ci-Jun Gao, Elina Wang, Jie Cui et al.</p>
+        <p class="abstract">Many everyday actions, such as inserting a key or threading a needle, succeed only if the wearer looks closely at one small target at the right moment. Existing egocentric datasets annotate actions, gaze, and intent, but none marks when and where such close looking is needed. We call these moments precise visual attention (PVA) events. EgoPVA contains 220 recordings (23.9 h): our own recordings of scripted tasks in four scenes (an office, an electrical engineering bench, a biochemistry wet lab, and a gym) and annotated recordings from Aria Everyday Activities (AEA). Each recording has synchronized egocentric video, inertial measurement unit (IMU), and gaze streams from Meta Project Aria AI glasses, and our recordings add simultaneous mobile electroencephalography (EEG). Each PVA event is annotated with its temporal boundaries and a tight bounding box around the target, whose center is the task-critical image coordinate. The benchmark has three tasks: (1) deciding, from the video clip of a candidate PVA event, whether the wearer&#x27;s action requires precise visual attention; (2) localizing, in the same clip, the image coordinate of the small PVA target; and (3) classifying PVA and non-PVA intervals from EEG. We evaluate eight open-source and two closed-source vision-language models on the first two tasks. Without task-specific training, most open models fail to beat a trivial baseline that marks every clip as PVA, and they locate the target poorly; fine-tuning one on EgoPVA raises its accuracy from 67.2% to 87.2% and puts 71% of its predicted targets within 5% of the image width (26% before). We present two downstream applications of EgoPVA: implicit eye-tracking calibration for egocentric AI glasses, where each detected PVA event provides a pseudo-calibration target, and EEG-based PVA classification toward brain-computer interfaces that sense when the wearer needs precise vision.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.04747v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.04747v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-04.html">&larr; 2026-12-04</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-05 08:53 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
