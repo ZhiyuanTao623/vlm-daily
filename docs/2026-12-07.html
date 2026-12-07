@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-07</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-07</h2>
+      <p class="count">7 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.07105v1" target="_blank" rel="noopener">UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-04</span>
+          <span class="cat">cs.CL</span>
+          <span class="school">UCLA</span>
+          <span class="arxiv-id">arXiv:2612.07105v1</span>
+        </div>
+        <p class="authors">Tien Anh Nguyen, Mohammed Eunus Ali, Muhammad Aamir Cheema, Tanzima Hashem, Md Rizwan Parvez</p>
+        <p class="abstract">Urban environments require AI agents to reason over fragmented, multimodal information sources, including maps, web data, and visual observations, under partial observability. However, existing benchmarks evaluate urban reasoning in a passive setting, where all relevant information is pre-assembled into static prompts. This masks a key limitation: real-world deployment demands active information seeking, multi-step tool use, and interactive clarification. We introduce UrbanAgentBench, a novel interactive benchmark for evaluating agentic reasoning in urban environments. UrbanAgentBench embeds models in a simulated multimodal ecosystem where they must iteratively retrieve missing information, engage in multi-turn clarification, and construct cross-domain API tool chains to achieve verifiable spatial goals. The benchmark consists of 242 verified long-horizon scenarios across Urban-Map-Web and Urban-Satellite, constructed via a hybrid pipeline combining expert annotation, LLM-driven synthesis, and multi-stage verification to ensure spatial validity and execution feasibility. Evaluating eight state-of-the-art LLMs and VLMs reveals a significant gap between reasoning and agency. In Urban-Map-Web tasks, performance degrades from moderate component accuracy to 50% end-to-end success due to compounding errors. In Urban-Satellite tasks, models frequently fail at perceptual grounding despite correct tool usage, resulting in only 35% success. UrbanAgentBench reveals systematic failures in interactive spatial reasoning for agentic urban AI.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.07105v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.07105v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.07060v1" target="_blank" rel="noopener">Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-04</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Irvine</span>
+          <span class="arxiv-id">arXiv:2612.07060v1</span>
+        </div>
+        <p class="authors">Yifeng Xiong, Chenxi Lin, Feng Qiao, Wei Liu, Yikai Wang, Xiaohui Xie, Xianming Liu, Hang Zhang</p>
+        <p class="abstract">Reasoning can improve end-to-end driving in rare and ambiguous scenarios, but placing explicit reasoning on the inference path introduces sequential computation that is undesirable for latency-sensitive deployment. We present RIDE (Reasoning Internalization through Distillation for Efficient Driving), a framework that internalizes explicit reasoning into latent decision tokens, preserving its benefits for planning without generating reasoning traces at inference. RIDE employs two structurally identical VLM paths that differ in their access to reasoning. The slow path processes driving context together with verified reasoning text, compressing this information into latent decision tokens that serve as the semantic interface to the lightweight downstream modules. We then freeze the slow path and initialize the fast path from its weights. Through self-distillation, the fast path learns to match the slow path&#x27;s latent decision tokens using driving inputs alone. At inference, the fast path requires only one serial VLM backbone pass, while lightweight downstream modules reuse the latent state for trajectory generation. On WOD-E2E, our 2B model achieves a test Rater Feedback Score of 8.0163, placing it among the strongest reported methods while maintaining substantially lower inference latency. Controlled analyses further show that explicit reasoning improves planning and the effectiveness of reasoning internalization. These results suggest that explicit reasoning need not remain on the inference path to benefit long-tail driving.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.07060v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.07060v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.06803v1" target="_blank" rel="noopener">Learning Variable Length Visual Tokens for Efficient Vision Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-04</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Ohio State</span>
+          <span class="arxiv-id">arXiv:2612.06803v1</span>
+        </div>
+        <p class="authors">Yusen Peng, Valentin Hofmann, Yuki M Asano, Sachin Kumar</p>
+        <p class="abstract">Image tokens account for much of the compute cost of vision language models (VLMs), particularly at high resolution. Prior research has sought to reduce this cost by pruning tokens deemed redundant or uninformative, primarily through training-free approaches focusing on general visual understanding tasks. In this work, we show that these approaches incur substantial accuracy losses on text-rich images, where they are outperformed by a simple finetuning strategy that pools consecutive fixed-size groups of image tokens. However, fixed pooling is fundamentally limited in that it compresses all regions uniformly, despite differences in the amount of information they might contain. We introduce VLVLM, a training-based approach that dynamically chunks image tokens using a lightweight boundary predictor. At 4x compression (i.e., using only 25% of the original image tokens), VLVLM retains 89% of the uncompressed models&#x27; performance on text-heavy visual benchmarks and outperforms both fixed pooling (87%) and training-free compression (82%), while preserving 99% performance on general tasks. Notably, the advantage persists under a more aggressive 8x compression: we obtain 85% retention compared with 81% for fixed pooling. These gains hold across VLM families, image encoders, and language model sizes (up to 14B). Further analyses show that the learned boundaries are semantically meaningful, aligning closely with text-rich regions. Code: https://github.com/skai-research/VLVLM. Website: https://yusen-peng.github.io/VLVLM-website.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.06803v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.06803v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.06676v1" target="_blank" rel="noopener">Learning to See Through Language: An Exploration of Language Modeling&#x27;s Effect on Visual Representations</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-04</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2612.06676v1</span>
+        </div>
+        <p class="authors">Mark Endo, Shiye Su, Yuhui Zhang, Serena Yeung-Levy</p>
+        <p class="abstract">Does language modeling on image-text data truly improve vision, or does it merely adapt visual features for language alignment? Despite rapid progress in multimodal large language models (MLLMs), this question remains poorly understood. We present the first systematic analysis of visual representations in MLLMs by probing popular model families across a broad suite of dense visual tasks and comparing each MLLM to its exact pre-MLLM vision encoder. We find that language modeling largely improves visual representations for semantic tasks but can degrade performance on fine-grained geometric tasks, such as monocular depth. We further show that scaling the language model consistently improves the quality of visual representations. Given the improved MLLM representations, we next examine how to best extract and aggregate these features. Since no single layer provides a universally strong representation and concatenating features across layers is impractical, we propose a lightweight adapter that efficiently combines features across MLLM layers, turning frozen MLLMs into competitive visual backbones. Finally, we study whether MLLM representations can improve downstream applications, including image generation and inverse dynamics modeling, and show that they can outperform pre-MLLM visual features as general-purpose representations. Together, our results provide a representation-centric perspective for understanding and leveraging MLLMs as visual foundation models.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.06676v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.06676v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.06672v1" target="_blank" rel="noopener">CT Reasoning with Fewer Visual Tokens through Adaptive 3D Inspection</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-04</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Yale</span><span class="school">UMass Amherst</span>
+          <span class="arxiv-id">arXiv:2612.06672v1</span>
+        </div>
+        <p class="authors">Zhipeng Tang, Wuao Liu, Benlu Wang, Jiaqing Yu, Juncheng Huang, Chin Siang Ong, Hong Yu, Zonghai Yao et al.</p>
+        <p class="abstract">Interpreting computed tomography (CT) requires both whole-volume context and fine detail of abnormalities occupying only a small fraction of the scan. Whole-volume encoding in existing CT vision-language models (VLMs) faces a dilemma: coarse sampling saves visual tokens but may obscure small abnormalities, whereas fine sampling preserves detail but incurs a high token cost across the entire volume. With visual input fixed before reasoning, these models also cannot revisit the scan for detail as needed. Inspired by radiologists&#x27; practice of surveying a scan before inspecting selected regions closely, we introduce ReViCT, a native 3D VLM with adaptive 3D inspection. ReViCT first reads the entire CT coarsely, then returns to the original scan during reasoning to inspect selected regions with finer 3D sampling, acquiring detail only where closer examination is needed. Across six CT question-answering tasks, ReViCT outperforms the compared general-purpose, closed-source, and medical VLMs, and is also more accurate than fine-tuned whole-volume encoding with the same backbone. On LIDC-IDRI nodule presence, where coarse sampling may obscure the target, it reaches 0.949 AUROC against 0.808 for the best of these VLMs, while reducing the visual tokens of whole-volume encoding from 13,824 to 3,456, a quarter of the original count. For nodules smaller than 6 mm, whose identification especially depends on fine spatial detail, sampling the inspected regions at 1 mm instead of 4 mm improves AUROC by 0.17. These results show that acquiring fine 3D detail where needed is more effective than sampling the entire CT more finely.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.06672v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.06672v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.06609v1" target="_blank" rel="noopener">SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-03</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Johns Hopkins</span>
+          <span class="arxiv-id">arXiv:2612.06609v1</span>
+        </div>
+        <p class="authors">Tajamul Ashraf, Tomas A. Cort, Ibrahim Dehshini Ali, Shameema Sikder, S. Swaroop Vedula, Daniel Khashabi, Vishal M. Patel</p>
+        <p class="abstract">Surgeons improve by reviewing recorded operations, and the questions they ask there can rarely be answered from a single frame: Did the capsulorhexis stay controlled? When did the complication begin? How long did each step take? Answering them means searching a long procedure for a brief moment, inspecting and measuring what happens there, and judging it against how the operation should unfold. Tool-using agents are built for exactly this kind of active investigation, yet no benchmark tests whether they can carry it out on surgical video. We introduce SURGENT, a benchmark for tool-using agents on surgical video, developed with surgeons and built on cataract surgery, one of the most common operations worldwide. SURGENT contains 1,905 tasks that probe situation awareness, surgical technique, intraoperative events, and temporal reasoning. Every task comes with a clinician-verified, executable trajectory over 20 diverse tools for temporal search, perception, spatial localization, measurement, and knowledge retrieval, totalling 9,198 verified steps. We evaluate agents in three complementary modes: predicting each next step from a verified history, solving each task end to end with live tool outputs, and auditing whether their reasoning is grounded in evidence and consistent with the surgical workflow. Benchmarking 17 general, medical, and proprietary vision-language models, we find that the strongest agents answer fewer than half of the questions (46.0%) and open- weight agents at most 31.4%. When given oracle clinician- verified evidence, open-weight agents gain up to 48 points, indicating that finding the evidence, rather than reasoning over it, is the main bottleneck. Code and data are available at https://github.com/Tajamul21/SURGENT</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.06609v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.06609v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.06589v1" target="_blank" rel="noopener">Concept Bottleneck Multimodal LLM</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-03</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Maryland</span>
+          <span class="arxiv-id">arXiv:2612.06589v1</span>
+        </div>
+        <p class="authors">Balaji Darur, Kabir Jamadar, Sanjoy Chowdhury, Ponnurangam Kumaraguru</p>
+        <p class="abstract">Multimodal LLMs can now ground their captions: every object they mention arrives with a segmentation mask showing where the model looked. What the model recognised stays hidden. The mask answers where and the words answer what, and nothing in these architectures requires the two to come from the same place. Concept Bottleneck Models make a prediction readable by routing it through inspectable concepts, but they have been confined to classification over a vocabulary fixed before training. We present CBMLLM, a concept bottleneck architecture for grounded captioning that ties the two together. The model learns a concept token for each object it finds in the image and uses every token twice: a spatial decoder turns it into a box and a mask, and the caption for that object is written from the same token. What locates an object is therefore what describes it, and each described object can be inspected, and intervened on, through the concept behind it. We evaluate CBMLLM on four tasks across six benchmarks, covering grounded conversation generation, multi-referring expression segmentation, region captioning and visual question answering, and it improves over prior grounded MLLMs on all of them; on grounded conversation generation it raises mask recall by 16.6 points over GLaMM at comparable caption quality. We further introduce VL-Assoc, an annotation-free metric using an MLLM judge to test whether a model&#x27;s own links between the objects it segments and the words it writes hold up under independent inspection.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.06589v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.06589v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-06.html">&larr; 2026-12-06</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-07 09:36 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
