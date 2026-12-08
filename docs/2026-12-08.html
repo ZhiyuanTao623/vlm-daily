@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-08</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-08</h2>
+      <p class="count">9 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.11712v1" target="_blank" rel="noopener">Code Any Shape: Feedforward 3D Program Generation from a Single Image</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-07</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span><span class="school">UIUC</span><span class="school">Johns Hopkins</span>
+          <span class="arxiv-id">arXiv:2612.11712v1</span>
+        </div>
+        <p class="authors">Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen et al.</p>
+        <p class="abstract">Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.11712v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.11712v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.11552v1" target="_blank" rel="noopener">TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-07</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Boston University</span>
+          <span class="arxiv-id">arXiv:2612.11552v1</span>
+        </div>
+        <p class="authors">Keanu Nichols, Dahye Kim, Zhuoqi Chen, Bryan A. Plummer, Deepti Ghadiyaram</p>
+        <p class="abstract">We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained temporal reasoning. Interpretability-based linear probing reveals that, across MLLMs, intermediate visual-encoder layers are temporally rich, but this signal dilutes toward the final layers. Motivated by this, we introduce TEMPURA, a lightweight framework that routes intermediate visual representations to the language decoder through relay tokens, leaving the native visual pathway intact. We explore three routing designs within TEMPURA, each using as few as 1.1M parameters with all pretrained MLLM components frozen. Regardless of the router, TEMPURA improves average accuracy across eight temporal reasoning and video understanding benchmarks by up to 8.2 points on InternVideo2-Chat-8B, 5.1 points on VideoChat2-Mistral-7B, and 3.1 points on Qwen2.5-VL-7B. We further compare TEMPURA against competing approaches and demonstrate superior performance in both temporal reasoning and video understanding. Our findings show where and how MLLMs process temporal signal, and offer a computationally efficient way to resurface it for better performance.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.11552v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.11552v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.11284v1" target="_blank" rel="noopener">What Remains After Retraction? Evidence Withdrawal in Medical VLMs</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-07</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">UT Austin</span>
+          <span class="arxiv-id">arXiv:2612.11284v1</span>
+        </div>
+        <p class="authors">Avinash Goutham Aluguvelly</p>
+        <p class="abstract">Multimodal models deployed in clinical workflows accumulate context across a conversation, and some of that context is later invalidated. We study whether an explicit withdrawal of invalidated evidence returns a vision-language model to the behaviour it shows without that evidence. Using chest radiography as the test bed, we evaluate four models (Qwen2.5-VL-7B, MedGemma-4B, GPT-4.1, GPT-5.5) on 388 VinDr-CXR images under seven conversation conditions. Each model first reads an image with a referral note that contradicts the reference label, then receives an explicit withdrawal of that note. Relative to an image-only read, failure after withdrawal is higher in every model, by +8.4 to +53.1 percentage points; a neutral second turn without a note produces no such gap, and the post-withdrawal answer matches the model&#x27;s own image-only answer on only 35 to 86% of answers. The residual failure takes different forms: the two open models continue to assert the withdrawn claim, GPT-4.1 predominantly answers uncertain rather than repeating it, and GPT-5.5 recovers most but not all cases. A control that withdraws a note consistent with the reference label separates persistence from over-correction and reverses the ranking of two models. A factorial follow-up removes the note text and the model&#x27;s own prior answer independently. Retaining the prior answer while deleting the note keeps failure far above the image-only baseline in all three models tested; the markers alter the transcript, and for GPT-4.1 the effect size depends on their wording, so this decomposition is suggestive. In these transcripts, deleting the text of invalidated evidence was not enough to withdraw it. All results are agreement with dataset labels in a controlled stress test, not clinical validation.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.11284v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.11284v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.10461v1" target="_blank" rel="noopener">Who Said What to Whom? Recovering Conversation Structure in Videos via Audiovisual and Language Grounding</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-07</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Michigan</span>
+          <span class="arxiv-id">arXiv:2612.10461v1</span>
+        </div>
+        <p class="authors">Emilio Villa-Cueva, Santiago Castro, Rada Mihalcea, Thamar Solorio</p>
+        <p class="abstract">We study conversation structure understanding in narrative videos (TV and films) by recovering who said what to whom: linking each utterance to a speaker face and estimating its addressee(s). We propose a framework that uses audiovisual features to link utterances to speaker identities and vision-language reasoning to refine speaker assignments and estimate addressees based in the video context. Our approach outperforms existing Vision Language Models (+14.4 average absolute improvement compared to the best open-weights VLM) and Diarization-based approaches (+11.6 vs the best system) for utterance attribution and addressee prediction (+11.9 vs best open system). Finally, we show that providing models with structured dialogue that includes predicted speaker-role information positively impacts multimodal social reasoning on existing VLMs, including social-dynamics classification and Theory-of-Mind QA.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.10461v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.10461v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.10018v1" target="_blank" rel="noopener">EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-06</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">NYU</span>
+          <span class="arxiv-id">arXiv:2612.10018v1</span>
+        </div>
+        <p class="authors">Shubham Ojha, Satyapragnya Kar, Julia Gontijo Lopes, Xintong He, Sai Qian Zhang</p>
+        <p class="abstract">AR glasses are emerging as always-on personal assistants that see the world from their wearer&#x27;s eyes and answer questions about everyday life. Answering such questions requires a vision-language model (VLM) to reason over long egocentric videos, but encoding every frame at full resolution produces more visual tokens than an always-on headset can process within its memory, latency and power budget. Most existing methods compress visual tokens only after the vision encoder has processed every frame. As a result, an always-on AR headset still pays the full cost of encoding its video stream. To address this, we draw two inspirations from the human visual system. First, because the camera is head-mounted, what the wearer sees changes only when the head or eyes move. Second, human vision is foveated: acuity peaks at the gaze point and fades toward the periphery. Building on these observations, we present EgoWAVE (Egocentric When-And-Where Visual Encoding), a framework that compresses visual input before the vision encoder using signals the headset already measures, such as head motion from its IMU and gaze from its eye tracker. For temporal compression, a tiny network reads head motion, eye motion and the agreement between their directions to decide when a frame is worth encoding, without accessing its pixels; it is trained by self-supervised cross-modal distillation from a frozen vision foundation model. For spatial compression, we foveate the tokens of each encoded frame: the region around the gaze keeps full resolution, and resolution decreases progressively toward the periphery. Across four VLMs on EgoEverything and HD-EPIC Kitchens, EgoWAVE stays within 0.6 points of uniform sampling&#x27;s average accuracy at 10% of its visual tokens, while cutting compute by 6-10$\times$, time to first token by 1.9-5.6$\times$ and energy by 73-84% on edge devices (Jetson Orin and Magic Leap 2).</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.10018v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.10018v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.09057v1" target="_blank" rel="noopener">Now You See It, Now you Ground It: Temporal Grounding with Vision-Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-05</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Washington</span>
+          <span class="arxiv-id">arXiv:2612.09057v1</span>
+        </div>
+        <p class="authors">Zhengyu Hu, Jieyu Zhang, Ziqi Gao, Ranjay Krishna, Radha Poovendran</p>
+        <p class="abstract">Temporal video grounding requires identifying the boundaries of events described by natural-language queries, including multiple occurrences of the same event. Existing approaches either predict structured intervals from separately extracted video and language features or leverage pretrained vision-language models (VLMs) to generate timestamps autoregressively. Neither fully combines joint multimodal understanding with explicit temporal localization. We introduce GAM (Ground Any Moment), a framework that turns pretrained VLMs into structured temporal grounders through three technical innovations. First, learnable moment slots are jointly contextualized with video and language tokens within the pretrained backbone, enabling parallel prediction of event boundaries and frame-level membership. Second, an IoU-aware training objective combines boundary, membership, and localization-quality supervision, while multi-scale anchor-guided assignment supports events of different durations and repeated occurrences. Third, we investigate high-resolution video encoding that preserves spatial information. Across nine benchmarks and 27 baselines, GAM 0.8B achieves 44.4 average mIoU, outperforming Qwen3.6-27B with 33X fewer parameters and 11.5X fewer inference FLOPs. IoU-aware supervision improves average mIoU by 9.1 points, while preserving spatial information enables GAM-High 0.8B to reach 47.9 mIoU, matching our 4B model with one-fifth of its parameters. Code is available at https://groundanymoment.github.io/</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.09057v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.09057v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.08496v1" target="_blank" rel="noopener">BioThread: Tracing Claim-Evidence Reasoning in Biomedical Scientific Figures</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-05</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2612.08496v1</span>
+        </div>
+        <p class="authors">Chenyue Li, Xiaoxiao Sun, Huangqingbo Sun, Yuwei Yang, Elaine Sui, Qinlin Zhao, Emma Lundberg, Serena Yeung-Levy</p>
+        <p class="abstract">Conclusions in biomedical research papers often depend on integrating results from multiple experiments reported across different figures. Vision-language models could help researchers synthesize this evidence by explaining how individual experimental results support a broader conclusion. This requires identifying relevant evidence, interpreting results in their experimental context, and preserving the strength and scope of the conclusions they support. Existing benchmarks evaluate scientific figure understanding through question answering and claim verification, but provide limited diagnosis of these capabilities and whether generated conclusions exceed the supporting evidence. To address this gap, we introduce BioThread, a benchmark of 2,870 tasks from 549 bioRxiv papers spanning 15 biological research areas. By pairing Direct evaluation of complete answers with Stepwise assessment of evidence interpretation and conclusion generation, BioThread helps diagnose where models struggle and whether their conclusions exceed the supporting evidence. Evaluation of 11 proprietary and open-weight vision-language models reveals gaps in both respects: identifying relevant panels does not ensure complete observation extraction, and conclusions may cover all required core claims yet overstate what the evidence supports. To investigate ways to mitigate these limitations, we develop ARICA (Adaptive Reading and Integrated Cross-figure Analysis), a training-free agentic method that combines targeted panel inspection, experiment-specific reading skills, and structured evidence integration. Across three VLM backbones, ARICA improves complete-answer accuracy in both formats, with Stepwise gains of 3.35-14.89 percentage points.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.08496v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.08496v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.08390v1" target="_blank" rel="noopener">Fail to See or Fail to Reason? Probing VLMs on Driving VQA with Tool-Derived Scene Text</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-04</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Purdue</span><span class="school">UNC Chapel Hill</span>
+          <span class="arxiv-id">arXiv:2612.08390v1</span>
+        </div>
+        <p class="authors">Jie Zhu, Xingpeng Sun, Yibo Yang, Xin Li, Wenbin He, Xiaoming Liu, Liu Ren</p>
+        <p class="abstract">What limits vision-language models (VLMs) in driving visual question answering (VQA): perceiving scene facts or reasoning with them? Prior studies identify weaker perceptual capabilities in smaller models but focus on individual question types, leaving unexplored how incorrect scene facts affect models of different sizes across diverse driving tasks. We introduce DriveTLM, a training-free probe that replaces the image with structured scene text. Off-the-shelf tools extract objects, road layout, relations, and motion from images or videos, and a deterministic textualizer writes their outputs as the only input to a frozen VLM without any domain fine-tuning. The evidence thus becomes controllable: we can replace estimates with ground truth, edit single facts, change their form and selection, or restore the image. We first show that scene text can replace visual input: on DriveBench, it outperforms direct image input and matched prompting baselines across models from small VLMs to GPT-5.5; on LingoQA it also improves video answering. We then show that the representation of scene facts matters: the same tool outputs help most once measurements are interpreted and facts are selected for the question. With the text format fixed, ground-truth scene facts improve performance across all tasks, with the largest gains in Perception. A stronger answering model primarily benefits Planning. These results suggest that perception remains the primary bottleneck across model sizes, while planning also relies on stronger reasoning capabilities. Finally, combining scene text with images further improves performance, demonstrating their complementarity.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.08390v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.08390v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.08219v1" target="_blank" rel="noopener">TARPLE: Target-Aware Semantic Prompt Learning for Few-Shot Object Detection in Remote Sensing</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-04</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">MIT</span>
+          <span class="arxiv-id">arXiv:2612.08219v1</span>
+        </div>
+        <p class="authors">Madeline Anderson, Miriam Cha, Nathaniel Maidel, William T. Freeman, Sara Beery, J. Taylor Perron, Kerri Cahoy</p>
+        <p class="abstract">Vision-language models align visual and textual representations, yet prior remote sensing detection methods in low-label settings typically rely on either zero-shot text prompting or visual feature comparisons, rather than jointly leveraging both modalities. We introduce TARget-aware Prompt LEarning (TARPLE), which learns semantic prototypes adapted to target objects using the aligned vision and text encoders of a pretrained VLM for few-shot object detection. We further study richer semantic supervision through object descriptions and find that, while class labels alone perform best, description-based prototypes become increasingly effective with more visual examples. Second, we examine robustness to image degradations common in satellite imagery and find that semantic prototypes remain substantially more stable than visual prototypes. This robustness is associated with improved vision-language alignment, measured by the shift between learned and hand-crafted prompt embeddings relative to target-object images. Across four remote sensing benchmarks, TARPLE consistently improves few-shot detection, with particularly strong gains for fine-grained categories that are difficult to distinguish visually.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.08219v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.08219v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-07.html">&larr; 2026-12-07</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-08 11:44 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
