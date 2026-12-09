@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-09</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-09</h2>
+      <p class="count">4 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.12258v1" target="_blank" rel="noopener">Gaze as Images: Evaluating Frozen Vision-Language Encoders for Distinguishing Autism Subgroups by IQ</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-08</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Washington</span><span class="school">Yale</span><span class="school">CU Boulder</span>
+          <span class="arxiv-id">arXiv:2612.12258v1</span>
+        </div>
+        <p class="authors">Targol Bakhtiarvand, Jugal Kalita, Pamela Ventola†, Frederick Shic, Adham Atyabi</p>
+        <p class="abstract">Eye-tracking classifiers for autism are mostly trained on small datasets and can rely on recording site, age, and data quality rather than gaze. We ask whether frozen, language-aligned image encoders can represent rendered gaze across groups that differ in intellectual functioning, under an evaluation that exposes these shortcuts. Each trial&#x27;s gaze was rendered as a heatmap and embedded with frozen encoders (Qwen2.5-VL-7B, CLIP ViT-L/14, DINOv2, ResNet-50); a linear probe separated typically developing children (TD, $n=65$), autistic children with FSIQ $\geq 85$ (ASD-HI, $n=33$), and autistic children with FSIQ $&lt; 85$ (ASD-LI, $n=33$) from two main sites. Under child-level repeated cross-validation, language-aligned encoders reached three-class balanced accuracies of 0.60 (Qwen2.5-VL; 0.58 with the layer selected inside each training fold) and 0.62 (CLIP, exploratory) against a chance level of 0.33, compared with 0.49 for age and data quality, 0.51 for 46 classical gaze statistics, and 0.55 for a baseline model that includes site; these gains were not significant with 131 children, and the macro-averaged area under the ROC curve (AUROC) did not separate the encoders from the site shortcut, although adding the embedding to it raised AUROC from 0.76 to 0.81. The signal was strongest for dynamic biological motion and for ASD-HI versus ASD-LI (0.68), partly reflected the amount of recorded gaze, tracked full-scale IQ within the autistic group ($ρ= -0.53$), and did not transfer to a held-out site for the three-class problem. Attributions passed a deletion test, and dwell on the most-viewed regions was graded TD $&gt;$ ASD-HI $&gt;$ ASD-LI. Frozen image encoders are a promising, inexpensive representation of gaze, a 7B vision-language model appears unnecessary, and naive baselines should be reported routinely in multi-site gaze classification.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.12258v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.12258v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.12195v1" target="_blank" rel="noopener">Label-Free Crosslingual Alignment for Visual Question Answering</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-07</span>
+          <span class="cat">cs.CL</span>
+          <span class="school">CU Boulder</span>
+          <span class="arxiv-id">arXiv:2612.12195v1</span>
+        </div>
+        <p class="authors">Michael Ginn, Woojeh Chung, Shamik Roy, Tanya Shourya, Rashmi Gangadharaiah</p>
+        <p class="abstract">Vision-language models show crosslingual disparities on visual question answering (VQA) tasks, even when the model is allowed to reason in a high-resource language like English. We find that these disparities are largely predicted by differences in hidden-state representations of image tokens when conditioned on a prompt in a particular language. We propose Latent Image Alignment (LIA), a simple intervention that explicitly aligns image token hidden states across languages to facilitate crosslingual transfer, without requiring gold labels. Specifically, we align hidden states for eight low-resource languages to match those of three high-resource languages (English, Chinese, Russian). We find that LIA is highly effective, improving VQA accuracy by an average of 5.9 pp across four datasets and three model sizes, with improvements up to 28 pp for the lowest-resource language. Furthermore, we find that LIA generalizes to four held-out languages, improving accuracy by an average of 2.9 pp.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.12195v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.12195v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.12120v1" target="_blank" rel="noopener">Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-07</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Cornell</span><span class="school">UPenn</span>
+          <span class="arxiv-id">arXiv:2612.12120v1</span>
+        </div>
+        <p class="authors">Jiasheng Shi, Andrew Lu, Bharath Hariharan</p>
+        <p class="abstract">Finding a specific object in a heavily cluttered scene can be difficult, even for humans. However, humans succeed at this challenging task, while the top vision-language models (VLMs) and object-detector models fall far behind. We introduce Lost in the Sauce, a benchmark of 1,551 image-object question pairs from 369 heavily cluttered real-world images across 14 scene types. Each question asks whether an object is present and, if so, where it is located in the image. We deliberately include objects that are expected but absent, as well as objects that are present in unexpected places, stress-testing both hallucinations and missed detections. Our results show that humans (88.26% F1) way outperform the strongest models - Gemini 4 Carbon High Thinking (50.76% F1), GPT-6 Astra High Thinking (31.14% F1), Qwen3.5-9B (26.85% F1), and SAM3 (30.52% F1). This reveals a significant gap in visual search capabilities of these models in cluttered scenes, where models get &quot;lost in the sauce&quot; of clutter. To better understand these failures, we investigate how the vision encoders of VLMs and object detectors represent the same object under different surrounding clutter. We find that removing clutter substantially reduces object-feature variation across these encoders, with reductions ranging from 27.9% to 78.5%. In contrast, DINOv3 shows the smallest reduction at only 21.9%, indicating that its object features are much less dependent on surrounding clutter. These findings suggest that clutter-sensitive visual representations may contribute to the missed detections and hallucinations observed in our benchmark. More importantly, they highlight DINOv3 as a promising foundation for building VLMs that can recognize and locate objects more reliably in heavily cluttered scenes. Our benchmark is publicly available at https://huggingface.co/datasets/JiashengShi/Lost-in-the-Sauce-of-Clutter .</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.12120v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.12120v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.12011v1" target="_blank" rel="noopener">Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-07</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">University of Maryland</span>
+          <span class="arxiv-id">arXiv:2612.12011v1</span>
+        </div>
+        <p class="authors">Bhrij Patel, Soumya Suvra Ghosal, Ramasuri Narayanam, Ananya Sai, Soumyabrata Pal</p>
+        <p class="abstract">We propose Hierarchical Capability Diagnosis (HCD), a novel exploration strategy for diagnosing the visual question answering (VQA) capabilities of multimodal large language models (MLLMs). Given an image and a target MLLM, and with no labeled data, practitioners need to know which questions a target model answers reliably, which only sometimes, and which never. We formalize this problem as capability--reward discovery. It differs from failure discovery, which searches for questions the target gets wrong at one fixed cutoff, by seeking diverse capabilities at every reward level, so the findings do not depend on a chosen threshold. To measure it, we introduce the Reward-Integrated Vendi Score (RIVS), which scores the diversity of the capabilities in the questions found within reward windows, integrated over the whole reward range. To maximize RIVS, HCD grows a tree of capabilities, i.e., the skills a question requires such as counting or reading small text, and uses the target&#x27;s rewards (how often it answers correctly) to decide which capability to explore next. Under an equal token budget, we compare HCD with baselines that use prompt optimization, embedding-based, and flat capability structure baselines. Across 10 datasets and three target MLLMs (Qwen-3.5-4B and InternVL3-1B, InternVL3-2B), HCD consistently achieves greater RIVS over baseline strategies, avoiding capability mode collapse in generated questions.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.12011v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.12011v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-08.html">&larr; 2026-12-08</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-09 12:28 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
