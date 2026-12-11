@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-11</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-11</h2>
+      <p class="count">10 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener">MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-10</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Johns Hopkins</span>
+          <span class="arxiv-id">arXiv:2612.17347v1</span>
+        </div>
+        <p class="authors">Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel, Lunbo Xu, Xiaohui Tao, Zhe Gan</p>
+        <p class="abstract">Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.17347v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.17323v1" target="_blank" rel="noopener">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-10</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2612.17323v1</span>
+        </div>
+        <p class="authors">Deheng Zhang, Letian Shi, Sayan Deb Sarkar, Runyi Yang, Yuqian Fu, Lei Sun, Kanzhi Wu, Luc Van Gool et al.</p>
+        <p class="abstract">Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason from that evidence. We present Thinking with Spatial Evidence, a framework for learning task-driven 3D evidence grounding and spatial question answering by reasoning on the same geometric evidence. Our approach decomposes spatial question answering into two stages. First, the vision-language model (VLM) predicts task-driven object instances as frame-wise oriented 3D bounding boxes. Using estimated camera poses, these predictions are aligned and fused into a shared reference coordinate frame. Second, the VLM answers the question based on both the video and the predicted 3D evidence. We supervise evidence grounding and evidence-conditioned spatial reasoning with stage-specific objectives. For evidence grounding, we combine structured-output supervision with a multi-view reprojection objective that enforces geometric consistency across views. For question answering, we distill geometric computation rules into the answering VLM through chain-of-thought (CoT) supervision, and generate response from the video, question, and boxes. Compared with a direct-answer-only baseline, our model improves performance by 13.1 points on ReVSI. By directly supervising the 3D evidence underlying spatial answers, Thinking with Spatial Evidence teaches models not only to predict the correct answer, but also to identify and reason from the spatial evidence. Our code, checkpoints will be publicly available. Project page: https://insait-institute.github.io/EvidenceThinker/</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.17323v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.17323v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.17316v1" target="_blank" rel="noopener">VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-10</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UIUC</span><span class="school">Northwestern</span>
+          <span class="arxiv-id">arXiv:2612.17316v1</span>
+        </div>
+        <p class="authors">Gayatri Deshmukh, Onkar Susladkar, Kiet A. Nguyen, Muntasir Wahed, Halil Ertugrul Aktas, Gorkem Durak, Ismini Lourentzou, Ulas Bagci</p>
+        <p class="abstract">Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Binary Spherical Quantization (ABSQ) module. Stage-2 aligns these representations with clinical semantics through patch-consistency matching and distillation from a frozen vision-language teacher pretrained on scan-text pairs, without requiring paired reports for VOLT&#x27;s own training scans. VOLT yields semantically structured representations that transfer effectively across segmentation, classification, visual question answering (VQA), report generation, and synthetic data generation. Compared with MedVAE, VOLT improves volumetric reconstruction PSNR by 4.19 dB. Under matched downstream protocols with frozen visual encoders, VOLT improves BTCV Dice by 6.30 points, reduces HD95 by 2.47, increases closed-ended VQA accuracy by 1.47 percentage points, and improves report-generation BLEU by 1.65 points.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.17316v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.17316v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.17307v1" target="_blank" rel="noopener">Know Where Photos Don&#x27;t: A Place-Knowledge Prior for Image Geolocation</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-10</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Johns Hopkins</span>
+          <span class="arxiv-id">arXiv:2612.17307v1</span>
+        </div>
+        <p class="authors">Dinura Dissanayake, Vishal M. Patel</p>
+        <p class="abstract">Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers. A gazetteer like GeoNames does not have this gap. We call a cell inhabited when GeoNames lists a populated place in it, so every inhabited cell, photographed or not, comes with a named place, region, and country. We turn this knowledge into a training-free prior that plugs into any geolocator. CLIP matches the query photo against GeoNames descriptions of 15,850 inhabited cells, and the resulting text prior re-scores the candidates that the geolocator proposes with no geotagged training photos and no retraining. A few hyperparameters per model are selected on a labeled validation split under one rule. Across four distinct geolocator families (GeoCLIP, G3, GeoRanker, and the OSV-5M baseline) and five test sets, it significantly improves 31 of 38 comparisons and never significantly hurts at 200 km or beyond. On held-out images from sparse cells, it adds 2.1 to 11.5 points at 750 km and enables GeoCLIP to match or exceed zero-shot open MLLMs that we tested at country scale. Used standalone, the prior is not beaten by any specialized geolocator at 750 km in these sparse cells. Geolocators pull ahead only as training coverage grows, and adding targeted photos to a retrieval database helps only the cells that receive them, confirming that visual coverage still matters at city scale. Ablations verify that the gain comes from the correct place names rather than a population prior. We release coverage-stratified test splits alongside a leakage audit of YFCC4k. Our project page https://dinuransika.github.io/know-where-photos-dont/</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.17307v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.17307v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.17277v1" target="_blank" rel="noopener">DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-10</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Santa Barbara</span>
+          <span class="arxiv-id">arXiv:2612.17277v1</span>
+        </div>
+        <p class="authors">Qianqi Yan, Richard Y. Chen, Chi Zhang, Daniel Cociorva, Xin Eric Wang</p>
+        <p class="abstract">Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page&#x27;s own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits. We present DocTwin, a paired and factorized dataset and evaluation framework built on this principle with 32k/3.7k/7.6k train/val/test samples. DocTwin spans six public corpora of receipts, invoices, multilingual forms and technical documents and three attack scopes, from one spliced field through coupled, semantically consistent edits to a whole regenerated page. One unified evaluation harness asks state-of-the-art vision detectors, general MLLMs and forensics-tuned MLLMs the same questions on the same items: whether the page was altered and which field was, so the two model families can be compared directly on detection and localization. Across twelve zero-shot models, generative document forgery is unsolved: vision detectors are near chance at the page level, and the strongest MLLM flags one genuine page in three. Training on DocTwin lifts both families. A compact vision detector trained on it reaches 0.87 AUC against 0.77 for the best zero-shot model Claude Opus 5, at a fifth of its false-alarm rate (6% against 33%); fine-tuning on the same pages lifts Qwen3-VL-8B from 41% to 75% localization accuracy, above every zero-shot MLLM. As training data, DocTwin carries further than an existing generative training set: at equal size, a detector trained on DocTwin transfers to AIForge-Doc, an outside dataset forged with two unseen generators, while one trained on AIForge-Doc&#x27;s own training split is at chance on DocTwin.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.17277v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.17277v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.16496v1" target="_blank" rel="noopener">Unlocking Compositional Visual Generation via Reinforcement Learning</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-10</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Georgia Tech</span>
+          <span class="arxiv-id">arXiv:2612.16496v1</span>
+        </div>
+        <p class="authors">Jialuo Li, Chieh-Yun Chen, Jiannan Huang, Min Shi, Fengzhe Zhou, Humphrey Shi</p>
+        <p class="abstract">We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existing benchmarks and aesthetic metrics to build a length-stratified evaluation suite with an independent visual-appeal metric. Under this controlled protocol, preference-trained rewards may induce reward hacking; what works instead is zero-shot probability-weighted scoring (ProbScore) from a compact multimodal LLM (MLLM), which outperforms preference-trained and prompt-likelihood rewards without requiring larger backbones. Treating the prompt corpus as the RL environment, we construct scene-graph-controlled corpora and show that a two-stage short-to-long curriculum outperforms single-stage training and naive mixing. To improve rollout efficiency and diversity, we combine prefix-sharing tree sampling with training-free feature modulation and velocity norm regularization, cutting compute and gradient variance while raising accuracy. Collectively, applying this recipe yields Imago-2B, -4B, -6B, and -8B without sacrificing visual appeal, establishing open-source state-of-the-art results at 6B and 8B while closely approaching Nano-Banana~2. We release our code, prompt corpora, evaluation infrastructure, and model weights as an open recipe for T2I RL post-training.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.16496v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.16496v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.16462v1" target="_blank" rel="noopener">Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-10</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Washington</span>
+          <span class="arxiv-id">arXiv:2612.16462v1</span>
+        </div>
+        <p class="authors">Soheil Keshavarz, Brian Yang, Bart G. Treece, Xuegang, Ban</p>
+        <p class="abstract">Infrastructure-mounted video analytics systems flag traffic conflicts using surrogate safety measures (SSMs), which lack the scene context needed to separate genuine near-misses from false alarms. Verification requires trained reviewers and does not scale to continuous monitoring. This paper proposes a retrieval-augmented, human-in-the-loop near-miss verification framework that combines (i) a set of previously reviewed events, (ii) an exemplar retriever that selects comparable reviewed events for few-shot prompting of vision-language models (VLMs), and (iii) an ensemble of three VLMs and a rule-based model to make more reliable near-miss identification and identify events that need human review. The study uses 300 conflicts detected at a Seattle intersection and reviewed by a trained panel, with 100 events held out to test the framework. The retriever combines video, metadata, and kinematic representations through tunable weights. Retrieved exemplars close roughly two-thirds of the gap between random selection and the best available exemplars, and improve classification performance and agreement with the panel over zero-shot prompting and random exemplars for every VLM tested. The proposed framework reaches 0.80 and 0.83 for recall and F1, respectively, with 84% of events handled by automated verification.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.16462v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.16462v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.15949v1" target="_blank" rel="noopener">FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-10</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UT Austin</span>
+          <span class="arxiv-id">arXiv:2612.15949v1</span>
+        </div>
+        <p class="authors">Khang Nguyen Quoc, Trang V. Nguyen, Luyl-Da Quach, David Harwath, Phuong D. Dao</p>
+        <p class="abstract">Plant disease diagnosis from leaf images is limited by visual ambiguity, as distinct pathogens often produce near-identical symptoms that single-task vision models cannot resolve. Multimodal vision-language models offer a path forward, but progress remains constrained by scarce annotated datasets and architectures that treat classification, detection, and reasoning as separate problems. In this study, we developed FOLIA (FOundation model for pLant disease Image Analysis), a vision-language foundation model based on a Multimodal Mixture-of-Experts Transformer with Sigmoid-Based Contrastive Learning, designed to leverage large-scale plant pathological image and text data for plant disease detection and management. FOLIA was pretrained on the LeafMD dataset of 268,759 plant leaf images spanning 39 crops and 195 disease and healthy classes, each paired with a plant-pathology text description, using a soft-target sigmoid loss. With minimal or no further fine-tuning, FOLIA was evaluated in 19 settings across 12 independent benchmark datasets, spanning zero-shot multimodal retrieval, few-shot image classification, visual question answering, and object detection, and achieved the best performance in 16 of them. By effectively combining complementary information from plant leaf images and detailed symptom descriptions, FOLIA offers a promising tool for improving diagnostic accuracy and providing deeper insights into disease pathology to support more effective plant disease management.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.15949v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.15949v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.15776v1" target="_blank" rel="noopener">Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-09</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Boston University</span>
+          <span class="arxiv-id">arXiv:2612.15776v1</span>
+        </div>
+        <p class="authors">Abrar Zahin Raihan, Aurchi Chowdhury, Nazia Tasnim</p>
+        <p class="abstract">Multimodal large language models struggle to read fine-grained evidence in charts and tables under constrained visual-token budgets. Training-free cropping can improve evidence access, but a single window must balance coverage of separated evidence against the detail needed to read it. We propose Component-wise Rank-1 Refinement (CR1R), which separates visually supported grounding responses into connected components and selects complementary crops without updating model parameters. CR1R adjusts the importance scores within each region to favor consistent row and column patterns, while leaving locations with zero scores unchanged. Experiments across ten chart and table benchmarks and four frozen backbones show downstream gains, with up to a 4.86-percentage-point improvement in table macro accuracy over the entropy-gradient grounding baseline, alongside better evidence alignment in all ten evaluated backbone-map pairings. Further results show that these views can complement extracted text and higher global resolution, with benefits extending beyond chart and table QA. Together, these findings establish a practical way to improve access to chart and table evidence and highlight evidence organization as a useful direction for training-free multimodal inference.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.15776v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.15776v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.15768v1" target="_blank" rel="noopener">MatQuant: A Benchmark and Coding Harness for Quantitative Figure Reading in Materials Science</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-09</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Berkeley</span><span class="school">UC San Diego</span><span class="school">UC Irvine</span>
+          <span class="arxiv-id">arXiv:2612.15768v1</span>
+        </div>
+        <p class="authors">Zhengding Hu, Chenyi Wang, Laisi Chen, Jinyu Liu, Kuntal Talit, Samah Mustafa Alawfi, Haseeb Ahmad, Tharushi N K E Ekanayake Mudiyanselage et al.</p>
+        <p class="abstract">Vision-language models (VLMs) have demonstrated strong semantic understanding of scientific figures, but still struggle with precise numerical measurements. We present MatQuant, a benchmark and coding harness for quantitative figure reading in materials science. The benchmark contains 800 figure-question pairs from 383 published papers, covering diverse figure structures and measurement tasks. We construct the benchmark by matching scientific figures with author-reported quantitative conclusions, providing source-grounded answers and question-specific precision requirements. To improve measurement reliability, we further introduce a coding harness with Plan-Measure-Verify stages. The harness identifies visual elements, generates Python code for numerical measurements with self-checking, and independently verifies results using diagnostic images. Experiments across multiple models show clear improvements in numerical accuracy.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.15768v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.15768v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-10.html">&larr; 2026-12-10</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-11 16:11 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
