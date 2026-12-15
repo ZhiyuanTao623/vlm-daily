@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-15</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-15</h2>
+      <p class="count">5 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.21065v1" target="_blank" rel="noopener">Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-13</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">USC</span><span class="school">UC Santa Barbara</span>
+          <span class="arxiv-id">arXiv:2612.21065v1</span>
+        </div>
+        <p class="authors">Parsa Razmara, Seyedarmin Azizi, Sajjad Ghiasvand, Ardalan Aryashad, Tina Khezresmaeilzadeh</p>
+        <p class="abstract">A user shows a visual assistant a photo of their object, says where they left it, and asks whether it is in a new photo. The remark is true but out of date, and it does not show which object in the new photo is theirs. People ignore it: in our study they still said &quot;yes&quot; to the moved object. Many vision-language models (VLMs) do not. We keep the photos fixed. The remark then makes the model worse at telling the user&#x27;s moved object from a lookalike in the old spot in 59 of 64 pairs of 16 open VLMs and four datasets, including photos from real homes. Four of six closed models also say &quot;yes&quot; to the moved object less often. The cost remains when the remark comes from an earlier turn or a simulated memory, and unrelated remarks can hurt too, though usually less. Yet when asked whether the new photo shows the same object as the user&#x27;s photo, seven models lose almost nothing. The failure depends on how the question is asked. We build two fixes on this. LoCo (Locate-then-Compare) has a localizer find the candidate and then a verifier, which we train on object pairs from videos, compare crops of the two objects. This removes nearly all of the cost on four datasets. PaST (Place-free STeering) is a lightweight fix inside the model, whose weights stay frozen. Activation patching traces much of the effect to a few attention heads, and PaST adds learned vectors to the middle layers. It is trained without any message that mentions a place and needs no second model call. Both fixes cut the cost to under half a point.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.21065v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.21065v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.20265v1" target="_blank" rel="noopener">Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-12</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Minnesota</span>
+          <span class="arxiv-id">arXiv:2612.20265v1</span>
+        </div>
+        <p class="authors">Ahmet Salih Yaman, Yaşar Utku Alçalar, Yingxue Zhou, Mehmet Akçakaya</p>
+        <p class="abstract">Vision-language models (VLMs) have demonstrated strong visual reasoning capabilities and are increasingly adopted for medical imaging, including MRI. However, pathology recognition with medical VLMs is commonly trained and evaluated using multiple-choice questions (MCQs), leaving their generalization beyond predefined answer choices unclear. On a fastMRI+ derived knee and brain MRI benchmark, we show that an MCQ-trained VLM achieves 96% accuracy in the standard MCQ setting, but performance drops to 57% when answer choices are shuffled and falls below 7% when the model must identify the pathology from the full curated vocabulary, revealing limited generalization beyond the MCQ setting. To address this limitation, we propose a two-stage training framework over the full pathology vocabulary. We first perform parameter-efficient supervised fine-tuning, followed by Group Relative Policy Optimization (GRPO) to further improve generalization, yielding substantial gains in full-vocabulary (FV) accuracy and robustness to answer-option order. We further extend the framework with Rank-DDx, which generates a ranked top-3 differential using rank-wise credit assignment and substantially improves top-3 recall while preserving top-1 accuracy. Our results highlight the importance of moving beyond MCQ-based training toward more generalizable and clinically meaningful pathology recognition with medical VLMs. Code will be released.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.20265v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.20265v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.20239v1" target="_blank" rel="noopener">More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-12</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Virginia</span>
+          <span class="arxiv-id">arXiv:2612.20239v1</span>
+        </div>
+        <p class="authors">Pinqiao Wang, Daiqing Qi, Wenhao Zhang, Lehan Yang, Tianlong Wang, Yiqing Yang, Hanzhang Yuan, Sheng Li</p>
+        <p class="abstract">A multimodal large language model (MLLM) can answer a question correctly from an image and then change its answer to the one given in a misleading note. We identify this phenomenon as Visual Overwrite. We then introduce EyeWitness to measure overwrites by pairing image-only and conflict responses for each of 12 models on 1,000 open-ended questions. A misleading note overwrites 15-77% of correct image-only answers across eight open models. When we compare questions that each model answers correctly with both the clear and blurred images, mild blur raises the mean overwrite rate from 41% to 55%. Verified edits that change the answer supported by the image reveal overwrites in both directions. Even on questions with an overwrite, adding the image generally shifts candidate scores toward the correct answer in seven of eight open models. In three models, activation patching most often restores a higher first-token logit for the correct answer than for the decoy when applied in late decoder layers. When the image-only answer is available as a candidate, contrast with a degraded image ranks the correct answer first on 64-99% of overwrite cases. Without that candidate, contrastive decoding still recovers 20-48% on three models. EyeWitness makes robustness to misleading text a measurable target for multimodal model development. Its paired tests can show whether training or decoding changes reduce overwrites and preserve gains from accurate notes.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.20239v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.20239v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.20160v1" target="_blank" rel="noopener">Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-12</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">Cornell</span>
+          <span class="arxiv-id">arXiv:2612.20160v1</span>
+        </div>
+        <p class="authors">Chen Yang</p>
+        <p class="abstract">Computational ethology has converged on a default workflow: annotate keypoints, train a pose estimator, and infer behavior from coordinates. As vision-language models (VLMs) automate keypoint drafting and video reasoning, a foundational question comes into focus: when should we estimate pose at all, and when do sparse coordinates discard the biological signal? We develop an information-theoretic and V-information framework--the Q1-Q4 Representation-Task Phase Diagram--implemented in Annolid via dual-system routing, offline distillation, and Mondrian conformal calibration. Across four public benchmarks (44+ animals, &gt;560,000 frames: Sturman OFT, CalMS21, coat-identical maDLC Tri-Mouse, and MARS), we establish four enduring findings: (i) sparse landmarks incur arena and morphological bottlenecks, yielding cross-camera collapse (69.7% to 63.4%), non-significant grooming bout correlation (r=0.30), and chance implant detection (45.0% vs. 100.0% zero-shot VLM); (ii) real Cutie segmentation rescues +35.1 pp human-GT F1 on mouse083 and achieves 100.0% zero-reset identity on coat-identical Tri-Mouse (luminance Re-ID: 28.7%); (iii) distilling recall-gated VLM labels with +20% active review beats 100/100 random draws (p_MC &lt; 0.01) and matches 100%-human pose across four classifiers at &gt;170-300x lower 100-hour cost; and (iv) Mondrian calibration on thinking_tokens achieves 90.6%-95.5% coverage (352 windows) without logits while documenting five negative results.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.20160v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.20160v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.20142v1" target="_blank" rel="noopener">Look Before You Answer: Active Evidence Seeking for Multi-Video, Multi-Stream Reasoning</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-12</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Duke</span>
+          <span class="arxiv-id">arXiv:2612.20142v1</span>
+        </div>
+        <p class="authors">Yuanhao Zou, Benjamin Planche, Zhongpai Gao, Chaoyi Zhou, Sihan Lyu, Anwesa Choudhuri, Meng Zheng, Terrence Chen et al.</p>
+        <p class="abstract">Multimodal large language models (MLLMs) have made rapid progress in video semantic understanding, yet real-world scenes are often recorded as multiple videos, each with multiple streams from different cameras and sensors (e.g., RGB, thermal and depth), and only a few frames carry the evidence that a question requires. A model must therefore actively seek the evidence by choosing which video, stream and moment to look at. To evaluate this ability, we build HayStream, a benchmark of 974 questions in four tasks, each asked over a haystack of 100 to 1,000 frames in which the evidence can lie in any stream with look-alike scenes; we evaluate both answer accuracy and evidence recall. We further propose Evi-Seeker, an agent that skims thumbnails of every stream, plans which evidence to look for, calls a tool to inspect one stream at full resolution, and verifies each observation, correcting its search until it has enough evidence to answer. It is trained with reinforcement learning under evidence rewards, which reward a correct answer in proportion to the evidence found. On HayStream, Evi-Seeker raises the joint score of answer accuracy and evidence recall over its baselines by 20.2% to 45.6% at haystack size 1,000 and performs comparably to proprietary MLLMs; on external cross-video benchmarks, it outperforms the previous state of the art.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.20142v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.20142v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-14.html">&larr; 2026-12-14</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-15 20:06 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
