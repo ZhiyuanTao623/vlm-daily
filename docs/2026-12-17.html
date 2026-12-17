@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-17</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-17</h2>
+      <p class="count">5 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.27086v1" target="_blank" rel="noopener">BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-16</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Michigan</span><span class="school">UC San Diego</span>
+          <span class="arxiv-id">arXiv:2612.27086v1</span>
+        </div>
+        <p class="authors">Qizhen Lan, Hang Zhang, Xiangchen Guan, Jingwei Duan, Yao Zhao, Mengchen Fan, Ruiqi Chen, Shuheng Cao et al.</p>
+        <p class="abstract">Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitudinal reports. Co-designed with physicians across 18 datasets, BrainTRACE v2 unites routine clinical scans, including normal studies, with annotated disease cohorts across 10,262 single-step questions and 35 multi-visit complete readings. Alongside the benchmark, we propose BrainReader, a radiology agentic harness with 18 specialist tools and 25 clinical reading skills. Evaluating the same frontier models on the same patients across 2D slices, a base 3D coding agent, and BrainReader reveals a clear capability gap. Frontier VLMs on 2D slices fail on over half of longitudinal reports. Crucially, granting 3D volumes and Python in a base agent brings no significant first-reading gain for four of five frontier models, proving that raw 3D access and general coding are not enough. Equipped with BrainReader, all five models jump by 21 to 26 points in first-reading accuracy, enabling open-weight models to decisively outperform closed-source frontier VLMs. We will release the benchmark, evaluation suite, and BrainReader.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.27086v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.27086v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.26210v1" target="_blank" rel="noopener">SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-16</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Cornell</span>
+          <span class="arxiv-id">arXiv:2612.26210v1</span>
+        </div>
+        <p class="authors">Yiming Zhang, Yixiang Hu, Peijun Dong, Shaofeng Zhang, Yuan Liu, Hongjie Zhang, Xue Yang, Zhihang Zhong</p>
+        <p class="abstract">Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them into a simplified executable 3D scene, and renders the scene from viewpoints that expose the queried spatial relationships to a vision-language model (VLM). Across GPT, Gemini, and Qwen backbones on ReVSI and MMSI-Video-Bench, SceneCompiler achieves higher accuracy than direct video QA at roughly one third of its end-to-end inference cost. It also matches or exceeds the accuracy of the strongest training-free methods evaluated, at a fraction of their cost.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.26210v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.26210v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.26059v1" target="_blank" rel="noopener">AlignDeformer: Learning Aligned Deformation Spaces for 3D Shapes</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-16</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Columbia</span><span class="school">University of Chicago</span>
+          <span class="arxiv-id">arXiv:2612.26059v1</span>
+        </div>
+        <p class="authors">Dale Decatur, Honglin Chen, Karran Pandey, Anna Frühstück, Rana Hanocka, Niloy Mitra, Paul Guerrero</p>
+        <p class="abstract">Current 3D generators simplify the creation of high-quality assets, but deforming them remains difficult: a deformation found on one shape cannot be directly reused on another. We introduce AlignDeformer, a feed-forward model that learns aligned deformation spaces: per-shape spaces of plausible deformations whose coordinates are shared; one deformation code produces analogous deformations on new shapes both within and across categories. Our key insight is to encode the deformation, not the deformed shape: codes are relative to a base shape, and a decoder, conditioned on a target shape, maps them to target deformation fields. Semantic alignment emerges on its own, even though every training pair shows two poses of the same shape and we use no correspondences, rigs/skeletons, or semantic labels. The resultant spaces are dense, codes transfer between shapes, and can be scaled or composed near the origin, enabling fast motion transfer, variation exploration, text-driven sliders, and drag-based editing. AlignDeformer is the only evaluated representation that is aligned: its alignment within a category is preferred by humans and VLMs roughly two to three times as often as baselines and cross-category roughly 10 times as often. It also improves deformation space interpretability while maintaining reconstruction accuracy. Project page: https://threedle.github.io/aligndeformer/</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.26059v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.26059v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.25938v1" target="_blank" rel="noopener">Do Vision-Language Models Already Know When They Need More Pixels?</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-16</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Berkeley</span>
+          <span class="arxiv-id">arXiv:2612.25938v1</span>
+        </div>
+        <p class="authors">Guanren Zhou, Xiaolei Chu, Ziqi Wang, Khalid M. Mosalam</p>
+        <p class="abstract">Adaptive resolution methods aim to reduce the inference cost of vision-language models (VLMs) by processing at high resolution only when more details are needed. This decision rests on signals available at low resolution, such as the model&#x27;s confidence or hidden states, an external router&#x27;s prediction, or a policy&#x27;s request. However, we argue that such signals may only flag low-resolution answers that are likely wrong, not predict which of them more pixels would fix. Because only wrong answers can improve, a method that merely detects errors can appear to know when more pixels help. To study this, we introduce an evaluation that separates error detection from fixability prediction, comparing each method with random resolution mixing at equal average cost. On four text-rich benchmarks, we also test whether fixes need finer native pixels by upsampling the low-resolution image to the high-resolution token budget. Across four VLMs and ten benchmarks, confidence identifies wrong free-form answers well, but predicts only weakly which ones higher resolution fixes. Hidden-state probes and gates improve this ranking modestly, yet along with external routers and policy requests, they offer little transferable gain over confidence at equal cost. The upsampled image recovers most high-resolution fixes without adding native pixel detail, yet low-resolution confidence ranks those upsampled fixes just as weakly. The gains of escalating uncertain answers appear mostly where error rates are low enough, and can come from detecting errors alone without knowing when more pixels help.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.25938v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.25938v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.25596v1" target="_blank" rel="noopener">LesionRG: Quantitative-Aware, Lesion-Grounded 3D Vision-Language Modeling for PSMA PET/CT Report Generation</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-15</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stony Brook</span>
+          <span class="arxiv-id">arXiv:2612.25596v1</span>
+        </div>
+        <p class="authors">Yang Xing, Savas Ozdemir, Hongxu Jiang, Ying Zhang, Oge Marques, Chenyu You, Yang Lu, Kang Wang et al.</p>
+        <p class="abstract">Automated PET/CT report generation requires interpreting whole-body scans while accurately characterizing individual lesions and their tracer uptake. Existing vision-language models rely primarily on scan-level representations, making it difficult to identify focal abnormalities and link each uptake measurement to the corresponding lesion. In this paper, we propose LesionRG, a lesion-grounded vision-language framework that augments the scan-level representation with visual features and uptake measurements for individual lesions. We train a dedicated lesion encoder to align local visual features with lesion descriptions via contrastive learning, then embed the maximum standardized uptake value (SUVmax) of each lesion in its visual representation. A hierarchical lesion-set fusion module models relationships among lesions to capture the overall pattern of disease. During post-training, we use clinical evaluation scores as rewards to refine the report generator. Compared with the state-of-the-art baseline on PSMA PET/CT, our framework improves BLEU-1 from 0.3617 to 0.4572, CIDEr from 0.0312 to 0.1189, and clinical macro F1 from 0.323 to 0.791. After adaptation to FDG PET/CT, our framework also outperforms existing report generation methods for this tracer. These results suggest that lesion-level grounding is a promising direction for automated radiology reporting. Code and model weights will be made publicly available.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.25596v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.25596v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-16.html">&larr; 2026-12-16</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-17 06:58 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
