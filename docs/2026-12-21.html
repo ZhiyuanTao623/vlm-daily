@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-21</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-21</h2>
+      <p class="count">5 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.30409v1" target="_blank" rel="noopener">One Lesion, Many Views: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-18</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Berkeley</span>
+          <span class="arxiv-id">arXiv:2612.30409v1</span>
+        </div>
+        <p class="authors">Yifei Sun, Haibo Jin, Yuan Gao, Wei Liu, Yi Huang, Hao Zhang, Kaihua Hou, Jian Wu et al.</p>
+        <p class="abstract">Vision-Language Pretraining (VLP) has emerged as a powerful paradigm for medical image understanding by leveraging unstructured reports. However, existing medical VLP methods often fall short in fine-grained lesion understanding, primarily due to the inherent sparsity of lesion-specific information within free-text reports and the lack of explicit lesion-level anchoring during alignment. To address these limitations, we propose Lesion-CLIP, a disentangled VLP framework for multi-dimensional lesion understanding, organizing the lesion-centric VLP along three axes: (1) what to align, via multi-dimensional data decoupling that decomposes 3D CT scans and radiology reports into five distinct semantic dimensions; (2) where to align, through dimension-specific space decoupling which projects image features into distinct subspaces; (3) how to align, using asymmetric direction decoupling to perform hierarchical dimension-level and lesion-level alignment. To support this framework, we curate LiLA, a pathology-calibrated 3D CT lesion dataset spanning type, size, location, phase, and attribute. Extensive experiments on LiLA and the public MSWAL dataset demonstrate that Lesion-CLIP achieves state-of-the-art performance across both discriminative and generative tasks.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.30409v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.30409v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.29982v1" target="_blank" rel="noopener">Evaluating Situated Affordances in Egocentric Video</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-18</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Washington</span><span class="school">UW-Madison</span>
+          <span class="arxiv-id">arXiv:2612.29982v1</span>
+        </div>
+        <p class="authors">Jia Li, Abdullah Khajamohideen, Ngoc Thien Dang Nguyen, Damien Delgado, Feiyu Du, Wenjie Zhao, Joel Gurivireddy, Jon E. Froehlich et al.</p>
+        <p class="abstract">An egocentric assistant must identify which part of an object serves a person&#x27;s goal, decide when the intended action is possible, and recognize when it has succeeded. We introduce EgoAffordance, a benchmark that evaluates these aspects of situated affordance understanding in first-person images and videos. The static track asks models to select or locate the parts of an object needed for different goals. It includes 3,051 questions across 1,305 images. The situated track asks whether an action is possible now or whether it has already achieved its intended outcome. We ask the same question at multiple points in a first-person video, showing only the footage up to each point. Across 15 multimodal large language models, the best closed-weight model achieves 94.5% accuracy on functional-part selection, compared with 46.2% for the best open-weight model. On the situated track, the best model achieves 69.5% judgment accuracy across 1,003 moments. Among 301 pairs of adjacent moments where the correct judgment changes, the same model answers correctly at both moments in 43.5% of pairs. Models often repeat outdated judgments. Even when they judge an action correctly, they can select supporting evidence that applies to a different moment in the video. Project page: https://jiali-home.github.io/egoaffordance/.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.29982v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.29982v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.29898v1" target="_blank" rel="noopener">Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-18</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Virginia</span><span class="school">University of Rochester</span>
+          <span class="arxiv-id">arXiv:2612.29898v1</span>
+        </div>
+        <p class="authors">Zijian Gu, Yuxi Liu, Zhenhao Zhang, Peng Wang, Qianhong Zhao, Song Wang, Jiang Bian</p>
+        <p class="abstract">Vision-language models (VLMs) show strong promise for medical diagnosis, yet fine-tuning on demographically imbalanced clinical datasets can amplify performance disparities across patient subgroups. Moreover, many existing fairness interventions rely on full-model fine-tuning, which is often impractical for billion-parameter foundation models. We propose Fair-LoRA, a unified framework that incorporates multiple fairness objectives through Low-Rank Adaptation (LoRA), including group-aware reweighting (GroupDRO-LoRA), fairness regularization (FR-LoRA), and a hybrid strategy that combines both (HF-LoRA). Building on our preliminary work, we use soft accuracy, a differentiable approximation of subgroup accuracy, to enable gradient-based optimization of fairness regularizers based on subgroup accuracy gaps. Experiments on glaucoma detection across ethnicity groups and cardiomegaly detection across race groups show that Fair-LoRA reduces subgroup accuracy gaps while updating less than 0.5% of model parameters. These results suggest that parameter efficiency and fairness are compatible, supporting the practical deployment of fair medical AI systems in resource-constrained clinical settings.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.29898v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.29898v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.29859v1" target="_blank" rel="noopener">Where Concepts Fire: Spatially Grounded Concept Bottleneck Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-18</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC San Diego</span>
+          <span class="arxiv-id">arXiv:2612.29859v1</span>
+        </div>
+        <p class="authors">Atharv Nair, Ge Yan, Tsui-Wei Weng</p>
+        <p class="abstract">Concept Bottleneck Models (CBMs) explain predictions through human-interpretable concepts, but typically do not reveal where these concepts appear in an image, making it difficult to verify the visual evidence behind concept prediction. To address this limitation, we introduce SpG-CBM, a spatially grounded CBM that jointly learns concept predictions and concept heatmaps using bounding box supervision from Grounding-DINO. SpG-CBM combines pooled heatmaps with global concept predictions for classification through a sparse linear layer. This design enables users to inspect the spatial evidence behind concept predictions and intervene on native concept heatmaps to correct model predictions. Across CUB, ImageNet and Places365, SpG-CBM achieves the best classification accuracy among CBMs, improving ANEC-5 over the strongest prior CBM by 0.51%, 1.11% and 3.97%. Against human-annotated parts, it raises pixel average precision (pxAP) by 23.57% on CUB-70 and 5.39% on PartImageNet++. Under VLM judges, its grounded concept precision exceeds the next-best method by 21.3% on CUB and 3.9% on ImageNet</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.29859v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.29859v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.29692v1" target="_blank" rel="noopener">Auditing VLM-Written Novelty Labels Behind an Agent&#x27;s Tool-Reuse Measurement</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-17</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Georgia Tech</span>
+          <span class="arxiv-id">arXiv:2612.29692v1</span>
+        </div>
+        <p class="authors">Jingzi Guo, Ge Jin, Siyang Shao, Yiren Wang, Kefei Yan, Frank F. Yang, Ziyi Yang</p>
+        <p class="abstract">Claims about generalisation rest on splitting a benchmark into familiar and novel items, and foundation models increasingly write such splits. A model-written split is itself evaluation data: it can be audited, and conclusions may depend on it. We study one case on ARC-AGI-3, a benchmark of simulated grid games without novelty annotations. A vision-language model (VLM) labels each level as familiar (S), reconfigured (V), or new (N) from rendered first frames and auxiliary game information. We freeze the labels for a pre-registered test of whether a multimodal agent reuses its self-written tools more on familiar levels, and audit them with five human annotators who had not seen the labels, a second VLM, and fixed-prompt reruns. The agent reuses about a quarter of its tools, but whether it prefers familiar levels remains inconclusive under every model label set (77% vs. 78% with the original labels). The audit shows that the comparison depends on the labeller: Cohen&#x27;s $κ$ is 0.27 to 0.67 between the VLM and a human and 0.15 to 0.52 between two humans, and the sources disagree mostly on the middle category, which the comparison excludes, so the label source decides which 90 to 147 of 179 cases are compared. We distil three lessons and three open questions for evaluations that split visual benchmarks with model-written labels.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.29692v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.29692v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-20.html">&larr; 2026-12-20</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-21 07:00 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
