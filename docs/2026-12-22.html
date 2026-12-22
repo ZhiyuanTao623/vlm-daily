@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-22</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-22</h2>
+      <p class="count">9 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.34736v1" target="_blank" rel="noopener">Evolving Prompts with Visual Evidence for Abnormality Grounding in Rare Neurological Diseases</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-21</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stanford</span>
+          <span class="arxiv-id">arXiv:2612.34736v1</span>
+        </div>
+        <p class="authors">Jun Li, Mingxuan Liu, Jiazhen Pan, Che Liu, Elisa Ricci, Wenjia Bai, Benedikt Wiestler, Daniel Rueckert et al.</p>
+        <p class="abstract">Abnormality grounding localizes abnormal regions in medical images. However, training a grounding model requires paired images and expert annotations, which are scarce for rare neurological diseases. Prompting frozen large vision-language models offers a training-free alternative, but existing prompting strategies can underperform a plain task instruction, and text-based prompt optimizers never see where a prediction goes wrong. Our key insight is that a visual task needs visual feedback: a performance metric tells how well a prompt works, but only an image shows where it fails. We propose dual-momentum, a prompt evolution framework where linguistic momentum refines prompts from their performance history, and visual momentum shows the meta-optimizer its grounding failures. In rare and common disease settings, dual-momentum improves mAP@50 by up to 5.5 points (62% relative) with fewer optimizer calls, and its visual feedback shrinks the grounded region from 1.7-2.0x to 1.1x the lesion area. On unseen rare diseases, dual-momentum outperforms full fine-tuning without updating model weights. Moreover, frontier orchestrators (e.g., GPT-6-Astra) that call it as a tool reach 8.5% higher mAP@50 at half the inference cost.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.34736v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.34736v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.34342v1" target="_blank" rel="noopener">DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-21</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Washington</span>
+          <span class="arxiv-id">arXiv:2612.34342v1</span>
+        </div>
+        <p class="authors">Ngoc-Khai Hoang, Ngoc-Quan Pham, Pham Khanh Chi, Thi Vu, Manh Luong, Hung Bui, Dinh Phung, Fatih Porikli et al.</p>
+        <p class="abstract">GUI agents powered by vision-language models offer a promising approach to automating tasks through graphical interfaces. Training these agents requires interaction trajectories, collected through either distillation or discovery. Yet before any trajectory can be generated, a task must be authored to define its objective. We introduce DroidForge, a source-code-informed agentic pipeline that automatically generates executable GUI tasks with valid initial states, golden states, and programmatic completion checks. DroidForge refines each task through iterative validation and repair, without relying on existing task templates or search. Using its own cloud-based agentic system, DroidForge then executes the generated tasks and collects successful interaction trajectories, producing DroidCorpus, which contains over 2,400 tasks across 116 open-source Android applications. Training on DroidCorpus improves all evaluated small Qwen3-VL and Qwen3.5 backbones, achieving state-of-the-art performance on AndroidWorld (87.1%) and reaching 44.8% success on MobileWorld under GUI-only evaluation.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.34342v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.34342v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.33940v1" target="_blank" rel="noopener">Beyond Visual Recognition: Image-Defined Traversal in Vision-Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-21</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">MIT</span>
+          <span class="arxiv-id">arXiv:2612.33940v1</span>
+        </div>
+        <p class="authors">Clara Petrova, Marin Soljačić</p>
+        <p class="abstract">We investigate image-defined traversal through tasks that vary in how readily their visual instructions can be verbalized and how far their processing orders depart from conventional spatial traversal. Our behavioral tasks range from glyph-conditioned branching to visual-key retrieval, symbolic traversal, and non-raster processing of natural-image grids. In behavioral evaluations, Gemini 3.1 Pro exhibits traversal failures despite strong recognition of individual visual elements. Mechanistic experiments with the open-weight Qwen3.6-27B reveal that increasing visual density substantially impairs ordinal judgments despite preserved object localization. Activation patching further reveals that visual information encoded in prompt coordinates exerts greater influence during high-jump than raster traversal. Blocking direct visual access during generation reduces this difference. Our findings suggest that VLM failures arise not only from limitations in visual perception, but also from difficulties adapting how visual information is accessed and used.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.33940v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.33940v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.33403v1" target="_blank" rel="noopener">Overjet-1: A Multi-modal Generalist Vision-Language Model for Grounded Dental Image Understanding</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-20</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Cornell</span>
+          <span class="arxiv-id">arXiv:2612.33403v1</span>
+        </div>
+        <p class="authors">Chenjun Li, Sri Kalyan Yarlagadda, Xinyu Yuan, Sagar Bhonde, Parisa Badihi Najafabadi, Kevin Wang, Mahmoud Sayed Badry, Asmaa Mady et al.</p>
+        <p class="abstract">A complete dental examination is an inherently multi-modal, multi-view diagnostic task. With the advent of vision-language models (VLMs), significant progress has been made in dental image analysis. However, current VLMs and task-specific models process single images in isolation, missing cross-modal context. We present Overjet-1, a generalist dental VLM built on Gemma 4 26B-A4B that natively processes multi-image, multi-modal inputs. Overjet-1 is post-trained on 1,631,594 supervised records spanning 122 dental tasks. These records are organized through the Dental Graph, a case-level representation that unifies tooth segmentations, finding regions, clinical measurements, and 3D geometry across all available multi-modal sources. The graph supplies the spatial coordinates for each training target, links observations of the same tooth across views, and constructs chain-of-thought (CoT) reasoning paths through graph traversal. We introduce Dental Consistency Reinforcement Learning (DC-RL), a novel framework extending Group Relative Policy Optimization (GRPO). DC-RL computes verifiable, deterministic reward signals directly from grounded facts in the Dental Graph, simultaneously optimizing diagnostic correctness and spatial localization without relying on extensive manual annotation or CoT distillation. Evaluated on MMOral-OPG-Bench, Overjet-1 achieves a new state of the art of 71.5%, compared to the best baseline of 61.3%. We also introduce Overjet Dental Bench, a more comprehensive benchmark covering 9 task families across single-image, multi-image, and multi-modal setups. Overjet-1 achieves a composite score of 73.5% on Overjet Dental Bench, outperforming top proprietary and open-source baselines (37.2%) significantly on real-world tasks. To our knowledge, Overjet-1 is the first model natively trained and evaluated on both multi-image and multi-modal dental tasks with grounded supervision.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.33403v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.33403v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.32568v1" target="_blank" rel="noopener">GainMasque: Auditing Masked Retrieval Gains and Repairing Evidence Integration</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-19</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">University of Minnesota</span>
+          <span class="arxiv-id">arXiv:2612.32568v1</span>
+        </div>
+        <p class="authors">Zhongxing Zhang, Emily K. Vraga, Jisu Huh, Jaideep Srivastava</p>
+        <p class="abstract">Incorrect information can undermine content quality, veracity, and integrity, and these challenges are amplified when such information is shared within multimodal information streams. Retrieval-augmented detection methods usually incorporate external evidence to improve predictions, but retrieval gains can mask whether model predictions depend on the retrieved evidence. To solve this issue, we propose GainMasque, an auditing and repair framework that disentangles retrieval gain from genuine evidence gain. First, GainMasque audits retrieval by comparing predictions with original and controlled evidence swaps, uncovering when retrieval gains remain without claim-conditioned evidence use. Then, we delineate systematic sources of masked retrieval gain, including retrieval and fusion mechanisms that rely on dataset, source, or label-correlated signals rather than evidence. To address these failures, we further introduce Decoupled Residual Evidence Fusion (DREF), which freezes the content model, corrects test-time shifts in the evidence score through bias alignment, and controls the evidence contribution using relevance- and agreement-based trust. GainMasque is backbone-agnostic and can be applied across multiple multimodal encoders and retrieval settings. Experimental results across diverse datasets and vision-language models show that retrieval gain often does not imply evidence gain, while DREF yields evidence gain with claim-conditioned scorers and bounds losses under noisy or corrupted retrieval. Together, GainMasque provides a systematic framework for auditing what drives retrieval gains and repairing how retrieval evidence shapes predictions.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.32568v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.32568v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.32435v1" target="_blank" rel="noopener">A Concept-Based Interpretability Benchmark for Pathology Foundation Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-19</span>
+          <span class="cat">cs.LG</span>
+          <span class="school">Harvard</span>
+          <span class="arxiv-id">arXiv:2612.32435v1</span>
+        </div>
+        <p class="authors">Xinhe Zhang, Bojan Karlaš, Minjun Kim, Arnau Marin-Llobet, Pengfei Jin, Yichen Wu, Na Li, Yevgeniy Semenov et al.</p>
+        <p class="abstract">Pathology foundation models are usually compared by downstream accuracy, which can hide differences in what their representations encode and what downstream predictors use. Existing concept-based methods often use concepts or explanations that depend on the model being analysed, which makes direct cross-model comparison difficult. We introduce a model-independent framework that compares foundation models using the same predefined pathology concepts. We derive 23 morphology factors from structured pathology reporting standards and ground them in 9,672 caption-asserted factor-panel examples from 4,586 open-access articles. Using factor-specific probes on 21 frozen encoders, comparing vision-only and vision-language models, we measure factor accessibility, or how well each factor can be linearly recovered from a representation. Encoders differ in both overall accessibility and their factor-level profiles, and models with similar overall accessibility can differ substantially in which factors are most accessible. We then remove factor-associated information using the corresponding factor directions and measure factor sensitivity, or how much downstream performance changes after removal. Across nine melanoma and colorectal prediction settings, accessibility is only weakly related to sensitivity, and sensitivity patterns are consistent across retraining but differ across encoders and tasks. Finally, we build a factor concept bottleneck that predicts from the 23 factor scores alone, allowing each prediction to be inspected as a sum of named factor contributions. Our framework therefore provides a common concept space for comparing both what foundation models represent and what factor-associated information downstream predictors are sensitive to, turning concept-based interpretability into a tool for comparative foundation-model analysis.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.32435v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.32435v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.32063v1" target="_blank" rel="noopener">Reframing GUI Grounding as Intent-Level Object Detection</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-19</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Princeton</span><span class="school">Columbia</span>
+          <span class="arxiv-id">arXiv:2612.32063v1</span>
+        </div>
+        <p class="authors">Sunqi Fan, Lingshan Chen, Shilong Liu, Xin Lai, Chengquan Zhang, Zhiguang Liu, Meng-Hao Guo, Shi-Min Hu</p>
+        <p class="abstract">Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propose IntentLoc, an intent-level object detection model that uses high-level semantic queries to equip a detector with intent understanding ability and introduces Crosshair Attention to progressively locate small GUI targets. Under the same backbone and training data, IntentLoc-GUI outperforms pure coordinate prediction baselines by 10.6 points, averaged with equal weight over four GUI grounding benchmarks and two model sizes. We further introduce Atypical-GUI-Bench, a manually curated benchmark for evaluating the robustness and generalization of GUI grounding models under atypical in-the-wild visual observations. Additionally, when integrated into an agentic framework with a VLM planner, our approach improves success on end-to-end GUI tasks. Code, all data (training data and benchmark), and models are available at https://intentloc.vercel.app/.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.32063v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.32063v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.31730v1" target="_blank" rel="noopener">Rosetta: Natural Language Readout of Vision Specialists</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-18</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Rutgers</span>
+          <span class="arxiv-id">arXiv:2612.31730v1</span>
+        </div>
+        <p class="authors">Zirui Zhang, Chengzhi Mao, Wen-Sheng Chu, Yaojie Liu, Ahmed Abdelkader</p>
+        <p class="abstract">Specialist vision models are trained to discover robust patterns and decision rules, often surpassing both human experts and frontier models. How can we extract this knowledge, obtained purely through end-to-end training, to empower agentic workflows and unlock scientific advances? Motivated by this question, we define natural language readout (NLR) as the problem of adapting a frozen vision-language model (VLM) as a faithful cross-modal interface to a frozen vision specialist. We tackle the challenge of neural translation with no ground-truth by treating specialist activations as inscriptions on a Rosetta stone and employing image editing prompts to curate the necessary parallel text. Our proposed Rosetta framework trains an adapter from specialist activations to VLM visual tokens, enabling natural language readout of specialist decisions and relevant image features. Across natural, synthetic, and clinical benchmarks, Rosetta outperforms DeViL on decision readout with gains up to +15 percentage points on iNaturalist, with ablations confirming the efficacy of both the training and data curation strategies. On NIH ChestX-ray14, Rosetta boosts feature-diagnosis accuracy by up to 2.13$\times$ compared to TEXTER. On decision-preserving image pairs, Rosetta outperforms both baselines in 10/12 cases, reducing fabrications by 33% on average. Notably, bridging a compact NIH specialist lets off-the-shelf Qwen2.5-VL-3B surpass domain-pretrained medical VLMs on NIH feature diagnosis (87% vs. 45%) and transfer zero-shot to MIMIC-CXR at 94% decision readout and 4.8% fabrication, without medical reader pretraining.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.31730v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.31730v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.31642v1" target="_blank" rel="noopener">Choosing the Right Evidence for Visual State Tracking</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-18</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Carnegie Mellon</span>
+          <span class="arxiv-id">arXiv:2612.31642v1</span>
+        </div>
+        <p class="authors">Noel Elias, Koome Murungi, Guowei Zhang</p>
+        <p class="abstract">Visual state tracking requires models to follow objects and their changing attributes over time, a setting where open-weight vision-language models (VLMs) still struggle on the VSTAT benchmark. We study two approaches: (i) combining a VLM with segmentation-based tracking; and (ii) query-adaptive frame selection and counting by parts without external tools. Ablations confirm that frame selection and counting each matter.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.31642v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.31642v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-21.html">&larr; 2026-12-21</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-22 07:24 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
