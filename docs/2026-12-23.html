@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-23</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-23</h2>
+      <p class="count">6 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.37223v1" target="_blank" rel="noopener">Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-22</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">MIT</span>
+          <span class="arxiv-id">arXiv:2612.37223v1</span>
+        </div>
+        <p class="authors">Marco Cipriano, Hannah Gao, Idan Shenfeld, Gerard de Melo, Antonio Torralba, Yael Vinker</p>
+        <p class="abstract">Alongside language, drawing is a fundamental means by which humans communicate ideas and reason visually. Despite growing interest in giving AI systems this capability, what it means for a model to draw remains poorly defined. Existing methods focus on individual drawing tasks, leaving open whether AI systems can acquire general-purpose drawing abilities. Building on research in human cognition, we introduce a unified drawing task space organized along two dimensions: the source of visual content and the degree of transformation required. Mapping existing methods onto this space shows that drawing capabilities remain fragmented across specialized systems. We then introduce a benchmark of 8 tasks spanning different regions of the space and evaluate 20 open-weight and closed-source VLMs. Strong models perform well on symbolic tasks such as plotting functions but struggle to place strokes precisely relative to visual input. Reasoning improves coarse spatial decisions but not precise stroke placement. Finally, we construct synthetic training data guided by the task space. Fine-tuning on this data improves stroke placement, with gains transferring to unseen tasks while largely preserving general language performance. Code, data, and models will be released.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.37223v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.37223v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.36356v1" target="_blank" rel="noopener">Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-22</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">NYU</span><span class="school">Rutgers</span>
+          <span class="arxiv-id">arXiv:2612.36356v1</span>
+        </div>
+        <p class="authors">Bangwei Guo, Guoning Zhang, Yang Zhou, Difei Gu, Jiaojiao Han, Wujiang Xu, Leon Axel, Dimitris Metaxas</p>
+        <p class="abstract">Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental question: Do we still need task-specific models in medical imaging? To investigate this question, we conduct a large-scale, multi-dataset empirical study across 19 public datasets and a private clinical cohort, comparing GPT-6.3 Astra with 41 medical baselines across multimodal question answering, radiology report generation, image classification, and segmentation. Without task-specific fine-tuning, Astra demonstrates remarkable capabilities across all four tasks, outperforming several medical MLLMs and competing with specialized models. Perhaps most surprisingly, Astra can directly generate anatomical contours, approaching the best specialists on several large organs and surpassing multiple dedicated segmentation models. This capability also extends to previously unreleased clinical data. Although specialists retain considerable advantages in classification and fine-grained segmentation, our findings suggest that general-purpose MLLMs are beginning to overcome the long-standing barriers to medical image analysis without explicit task-specific training, opening new possibilities for the development of medical AI.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.36356v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.36356v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.36231v1" target="_blank" rel="noopener">On the Geometry of Hierarchy: An Empirical Study in Vision and Language Transformers</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-22</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Carnegie Mellon</span><span class="school">Harvard</span>
+          <span class="arxiv-id">arXiv:2612.36231v1</span>
+        </div>
+        <p class="authors">Arnau Marin-Llobet, Thomas Fel, Michael J. Tarr, Demba E. Ba</p>
+        <p class="abstract">Does hierarchy in the data become hierarchy in the representation, and if so, in what geometric form? The taxonomies that label vision and language datasets are often hierarchical, but a network trained on them is never told that a beagle is a dog, an animal, or a living thing; so whether a model&#x27;s representations carry the taxonomic tree, and in what shape, must be tested empirically. We define two measurements: whether a child concept&#x27;s subspace is contained in its parent&#x27;s, and whether the parent&#x27;s feature fires concurrently with the child&#x27;s. In small transformers trained on synthetic data, tree-structured training data gives rise to nested subspaces, whereas data without hierarchical structure does not. Similarly, across all families of pretrained large vision, language, and vision-language models (VLMs) we tested - examining the image encoders of the latter - hierarchical nesting is present, aligns with the ground-truth semantic tree, and varies little with model size. At the same time, the readouts across models differ depending on the training objective. VLMs (e.g., CLIP) preserve the parent firing on the child at the output, class-supervised models (e.g., ViT) preserve a portion of it, and self-supervised models such as DINOv2 preserve less of it. Our results indicate that semantic hierarchies in the training data are naturally encoded in nested model subspaces rather than in single directions; however, how much of this hierarchy stays readable differs with the training objective.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.36231v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.36231v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.36105v1" target="_blank" rel="noopener">Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-22</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UCLA</span><span class="school">Purdue</span>
+          <span class="arxiv-id">arXiv:2612.36105v1</span>
+        </div>
+        <p class="authors">Yiyang Liu, Qifan Wang, James Chenhao Liang, Dongfang Liu, Ying Nian Wu, Heng Fan, Cheng Han</p>
+        <p class="abstract">Multi-image reasoning requires multimodal large language models (MLLMs) to integrate visual evidence across images. However, how cross-image interaction shapes the visual representations used for generation remains unclear. We examine this interaction through visual Keys and Values, which govern how text queries attend to and aggregate visual information. We observe that cross-image interaction changes both components: disabling its induced change in either one lowers accuracy. Describing later-image Keys and Values as coefficients along directions defined by earlier images, we find that cross-image interaction makes more of these coefficients negative. Removing or reversing the negative reconstruction terms in the current representation progressively weakens support for the correct answer. This degradation serves as an effective reference branch for Key-Perturbed Contrastive Decoding (K-PCD) and Value-Perturbed Contrastive Decoding (V-PCD), two training-free methods that contrast original predictions against internally perturbed visual branches at inference time. Across seven models from three families and four multi-image benchmarks, K-PCD and V-PCD achieve the two highest average accuracies and outperform state-of-the-art baselines in cross-model average accuracy on three of four benchmarks. Code is available at https://github.com/comeandcode/Perturbed-KV-Contrastive-Decoding-MultiImage-MLLM.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.36105v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.36105v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.36056v1" target="_blank" rel="noopener">Image Keys and Values are Asymmetric in MLLM Text-to-Image Attention</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-22</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UCLA</span><span class="school">Purdue</span>
+          <span class="arxiv-id">arXiv:2612.36056v1</span>
+        </div>
+        <p class="authors">Yiyang Liu, Qifan Wang, Dongfang Liu, James Chenhao Liang, Tianyang Wang, Ying Nian Wu, Heng Fan, Cheng Han</p>
+        <p class="abstract">Multimodal Large Language Models (MLLMs) integrate visual information via text-to-image (T2I) attention in the decoder. While recent studies identify various T2I attention phenomena, the underlying signals driving this attention remain underexplored. We investigate this through a structural analysis of image Key and Value representations, decomposing each into a visual prior and an instance-aware residual. This uncovers two Key-Value asymmetries: image Keys are generally prior-dominated while Values are residual-dominated; across layers, the residual grows in Values but fades in deep-layer Keys. A cross-distribution analysis further shows the Key prior is input-agnostic, retaining high similarity under extreme distributional shifts. This reveals a routing-content gap: deep layers carry rich instance-aware content in Values, yet route attention through Keys dominated by an input-agnostic prior. Notably, within the same model family, the larger model exhibits a greater instance-aware component in its image Keys, providing complementary support for residual amplification. We therefore propose Image Key Steering, a training-free approach that amplifies the instance-aware component of deep-layer image Keys. Across four MLLMs and ten benchmarks, Image Key Steering consistently improves base-model performance, with the largest gains on tasks requiring precise visual grounding.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.36056v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.36056v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.35654v1" target="_blank" rel="noopener">The Pixel Tax for Vision-Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-21</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UNC Chapel Hill</span><span class="school">University of Virginia</span>
+          <span class="arxiv-id">arXiv:2612.35654v1</span>
+        </div>
+        <p class="authors">Xujun Che, Rajatsubhra Chakraborty, Ritabrata Chakraborty, Shuhan Yuan, Depeng Xu</p>
+        <p class="abstract">Vision-language models can read text from pixels, and rendering text as images is now used both to compress long contexts and to sidestep tokenizers that charge some languages more than others. But what does it cost a model to read a given script? We price each language at its legibility size, the font size at which the model reaches 90% of the accuracy it can attain, measured with psychometric curves for four models and 30 language variants in 21 scripts. Priced this way, pixels are far more unequal than they look at a fixed font size: for the models whose cost grows with page area, inequality across languages grows 2.6-3.3-fold, and almost every script that seems cheaper than English becomes more expensive. The size a script needs is not set by how complex its glyphs are. It is set by how much of the script the model has seen: a few hundred rendered pages make an unreadable script legible, and adapting the vision encoder alone does almost as much as adapting the whole model. An ideal reader that knows the glyphs but no words reads every script at 3.7 pixels per em or less, while the models need 6 to 29. The same curves tell us how to pay less. Three small probes per language read nearly as many languages well as one safe size for all, with a third to half of its tokens, and a forgetting schedule that shrinks personal data faster than the text around it erases phone numbers in every script we tested. For these models, legibility is learned, not seen.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.35654v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.35654v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-22.html">&larr; 2026-12-22</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-23 06:58 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
