@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-24</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-24</h2>
+      <p class="count">3 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.38762v1" target="_blank" rel="noopener">Active Spatial Reasoning Beyond Local Perception</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-23</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UIUC</span>
+          <span class="arxiv-id">arXiv:2612.38762v1</span>
+        </div>
+        <p class="authors">Zihang Lin, Aditi Tiwari, Zhenhailong Wang, Heng Ji</p>
+        <p class="abstract">Recent benchmarks often frame spatial intelligence as a perception-centric task. Even within an active perception-action loop, actions often serve to obtain a local view that makes the answer directly apparent. Many real-world spatial questions, however, admit no such view: their premises may be distributed across rooms, their answers may depend on operations that have not yet been performed, or they may hold only after changes that have not yet happened. Answering such questions requires agents to acquire views of the relevant premises, recover their geometry in 3D, and integrate this evidence to infer spatial relationships and outcomes. We formalize this setting as active spatial reasoning beyond local perception, in which the views show only premises, never the answer, and introduce BeyondSight, a benchmark for this task with 2{,}000 episodes in 763 ProcTHOR houses. Across twelve vision-language models, the open models score near chance, mostly because they never acquire the evidence. GPT-6 Astra reaches 57.0%, yet even with the premises in view, it measures metric relations in the image plane. Agentic harnesses that add planning, memory and depth tools do not close this gap. Further analysis shows that agents are especially vulnerable on Global questions, whose premises lie in other rooms: plans name the right rooms but are not carried out, and memory does not track which premises were found. What agents lack is closed-loop execution of their plans, a memory that indexes the premises in 3D, and view selection that avoids perspective distortion of distances and angles.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.38762v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.38762v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.38416v1" target="_blank" rel="noopener">Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-23</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">NYU</span>
+          <span class="arxiv-id">arXiv:2612.38416v1</span>
+        </div>
+        <p class="authors">Tianhua Xia, Kai Zhang, Xinyuan Zhang, Stefano Ambrogio, Jieyu Lin, Sai Qian Zhang, Xin Luna Dong, Barbara De Salvo et al.</p>
+        <p class="abstract">Personal assistants need compact visual memories that preserve fine detail for questions unknown at capture time. We introduce \textbf{LongViM}, a Visual Token Memory framework that exploits long-horizon temporal redundancy across hours and days to \emph{compress repetition without erasing changes}. During online memory construction, a learned Rate Selector guides a learned variable-rate Tokenizer to preserve new evidence while compressing recurring content. At query time, a keyframe-conditioned Decoder combines compact tokens with historical references to recover detailed observations. We also introduce \textbf{LongViMQA}, comprising fine-grained visual questions spanning seven days of personal recordings. Across three benchmarks and two vision-language models, LongViM achieves \textbf{$5000\times$ compression} relative to raw RGB video while retaining 85--99\% of uncompressed-frame VQA accuracy. On LongViMQA, it delivers \textbf{43\% higher VQA accuracy} than the strongest evaluated SOTA at $2000\times$ compression. At $8000\times$, it still outperforms the best $1000\times$ baseline using \textbf{only one-eighth the storage}. These gains extend to retrieval-based QA, with a \textbf{37.9\% accuracy improvement} over SOTA methods at $8000\times$ compression.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.38416v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.38416v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.38339v1" target="_blank" rel="noopener">Composed Document Image Retrieval via Edit-Localized Patch Prediction</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-23</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UIUC</span>
+          <span class="arxiv-id">arXiv:2612.38339v1</span>
+        </div>
+        <p class="authors">Samyak Rawlekar, Yuanwei Wu, Zhiyuan Ruan, Paribesh Regmi, Pallav Patel, Hongcheng Wang, Narendra Ahuja</p>
+        <p class="abstract">Composed image retrieval (CIR) uses a reference image and a short modification text to retrieve a target image. Existing CIR benchmarks pair separately collected images of natural scenes or fashion products, with text describing their differences. We study composed document image retrieval, where the target is a edited version of the reference, with page elements added, removed, replaced, moved, or restyled. We introduce CDocIR, the first benchmark for this setting, with 22,925 triplets, each containing a reference image, modification text, and a target image, built from public documents across five classes. For evaluation, the galleries include same-source distractors with different edits, requiring methods to distinguish versions of the same document. On CDocIR, the reference image alone is a strong baseline, while text alone performs poorly but improves retrieval when paired with the reference. Benchmarking existing CIR methods and multimodal large language models (MLLMs) shows that methods combining the image and text into a single query embedding struggle to distinguish edited document versions. Building on these findings, we propose EditPointer, a baseline which uses the text to predict how each reference patch feature should change. An edit gate gives greater weight to patches with larger predicted changes, and relative-edit matching favors candidate patches that match the predicted features more closely than the original ones. With a frozen CLIP encoder and 1.84M trainable parameters, EditPointer achieves 60.1 R@1, exceeding the strongest trained CIR method and zero-shot MLLMs by 4.8 and 7.1 points, respectively. The gate also supports sparse scoring and post-hoc delta-consistency reranking, which reaches 62.3 R@1 with hubness correction.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.38339v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.38339v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-23.html">&larr; 2026-12-23</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-24 07:12 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
