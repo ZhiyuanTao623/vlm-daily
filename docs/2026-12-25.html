@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-25</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-25</h2>
+      <p class="count">4 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.41372v1" target="_blank" rel="noopener">Disease Foundation</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-24</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Harvard</span><span class="school">Johns Hopkins</span><span class="school">Northwestern</span>
+          <span class="arxiv-id">arXiv:2612.41372v1</span>
+        </div>
+        <p class="authors">Pedro R. A. S. Bassi, Szymon Płotka, Wenxuan Li, Fabian Ozga, Ignacy Kolton, Timing Yang, Feng Wang, Arkadiusz Sitek et al.</p>
+        <p class="abstract">Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detection and segmentation directly from radiology reports, without requiring scarce disease segmentation masks. Our new loss functions turn disease descriptions in reports into constraints on disease presence, location, and extent, providing scalable supervision for learning voxel-level alignment between 3D image features and disease language embeddings. Trained on up to 186k 3D CT scans and reports, Disease Foundation surpassed alternative foundation models in disease detection (direct inference) and downstream disease segmentation, classification, and report generation. Disease Foundation surpassed the best alternative foundation model, RADAR (trained on a dataset an order of magnitude bigger than ours), by +6% average AUC in detecting 113 diseases. These results establish Disease Foundation as a state-of-the-art foundation model for abdominal CT and support report-supervised disease segmentation as an effective alternative to standard contrastive pretraining. Open code and model weights: https://github.com/MrGiovanni/DiseaseFoundation</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.41372v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.41372v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.40399v1" target="_blank" rel="noopener">A Survey on Knowledge Distillation of Vision-Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-24</span>
+          <span class="cat">cs.CL</span>
+          <span class="school">Rutgers</span>
+          <span class="arxiv-id">arXiv:2612.40399v1</span>
+        </div>
+        <p class="authors">Hoang Tran Vuong, Dat Dao, Pham Khanh Chi, Minh-Phuc Truong, Quyen Tran, Linh Ngo Van, Thien Huu Nguyen, Thanh-Toan Do et al.</p>
+        <p class="abstract">Vision-language models (VLMs) achieve strong multimodal performance but remain expensive to deploy. Knowledge distillation (KD) is an effective approach for compressing these models and transferring their capabilities to more efficient student models. While KD for large language models (LLMs) is already well surveyed, no existing work provides systematic coverage of KD for VLMs, where the addition of a visual modality introduces challenges that text-only distillation does not face. This paper presents the first dedicated survey of knowledge distillation for vision-language models. We propose a unified taxonomy that organizes methods along three orthogonal views: knowledge type, teacher accessibility, and structural compatibility, use it to organize methods across major VLM distillation settings. We also survey the associated datasets and evaluation protocols, identify open challenges and outline directions for future research. We further maintain a GitHub repository at https://github.com/HoangTran223/Awesome-Knowledge-Distillation-of-VLMs to compile all surveyed papers, which we will actively update.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.40399v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.40399v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.40183v1" target="_blank" rel="noopener">LiveDraft: Speculative Revision for Streaming Vision-Language Inference</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-24</span>
+          <span class="cat">cs.CL</span>
+          <span class="school">Carnegie Mellon</span>
+          <span class="arxiv-id">arXiv:2612.40183v1</span>
+        </div>
+        <p class="authors">Pengan Chen, Kaisheng Zheng, Liang Hong, Lixia Yi, Jiayi Li, Ziqian Lin, Xinyuan Liu, Jiyue Jiang et al.</p>
+        <p class="abstract">Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write once: the trigger-then-decode loop decodes every update from scratch; each update costs a full serial decoding pass, and premature or redundant outputs accumulate. We introduce LiveDraft, a training-free inference framework that reformulates streaming vision-language inference as speculative revision through a verify-then-revise loop. LiveDraft keeps its current output as a revisable live draft, verifies it against each new observation in a single parallel forward pass, and regenerates it only when new evidence refutes it. Token-level verification detects localized refutations, self-speculative regeneration reuses the still-valid prefix as proposals accepted in parallel, and agreement-gated revision either revises the draft in place or commits it. Across three VLM backbones on streaming video commentary, LiveDraft achieves a 2.7-4.4x speed-up over a state-of-the-art streaming baseline at matched event coverage while improving accuracy, completeness, fluency, conciseness, and consistency. On interactive streaming agents, LiveDraft reduces per-task inference time by 48-56% for GUI agents and increases the interaction frame rate of real-time game agents by 1.86x with higher task success. Code is available at https://github.com/cpa2001/LiveDraft</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.40183v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.40183v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.40101v1" target="_blank" rel="noopener">Confidence Inflation from RL Post-Training in Video Language Models</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-24</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Stony Brook</span>
+          <span class="arxiv-id">arXiv:2612.40101v1</span>
+        </div>
+        <p class="authors">Yunsoo Kim, Jiacheng Qiu, Charles B. Mikell, Petar M. Djurić, Sima Mofakham</p>
+        <p class="abstract">Reinforcement learning with verifiable rewards (RLVR) can improve answer accuracy in video multimodal LLMs, but its effect on their confidence has not been measured. We compare two checkpoints item by item through the option-letter distribution, which serves as the confidence readout, and restrict the primary analysis to items that both checkpoints answer incorrectly, so that changes in confidence are separated from changes in correctness. On that set, RL post-training systematically raises confidence, usually without a change in the predicted answer. We call this effect confidence inflation, and its paired estimate the calibration tax. The tax replicates across three benchmarks and three model scales, and its distribution over question types is associated with the post-training recipe rather than with the measures of item difficulty we considered. Much of it comes from an item-dependent rescaling of the option logits that preserves the predicted option but changes the confidence assigned to it. On HERBench, among items whose prediction did not change, a fixed confidence threshold of 0.8 accepts 59% more items after RL, and the error rate among them rises from 27.6% to 36.2%. Reward-side interventions move the readout, but their effects do not replicate across training runs. A label-free global rescaling after training removes 68% of the tax with no change in accuracy. Our method, Reference Margin Anchoring (RMA), instead adds a two-sided penalty during RL that anchors the readout margin to that of the frozen reference model already used by the KL term. Across four independent 1200-step runs, RMA removes 58% to 95% of the tax (mean 73%) and largely restores the SFT operating point at fixed thresholds, at an average accuracy cost of 0.8 points, about the size of the accuracy gain of RL over SFT at this training length. The reduction transfers to the option letters the model emits.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.40101v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.40101v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-24.html">&larr; 2026-12-24</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-25 07:30 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
