@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-29</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-29</h2>
+      <p class="count">2 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.44164v1" target="_blank" rel="noopener">STaR-VL: Capability-Aligned Reinforcement Learning for Visual-Temporal Memory</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-28</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UIUC</span>
+          <span class="arxiv-id">arXiv:2612.44164v1</span>
+        </div>
+        <p class="authors">Chih-Ting Liao, Zhikai Pan, Qinglong Zheng, Xin Cao</p>
+        <p class="abstract">Vision-language models can recognize objects in individual images yet struggle to tell which objects have appeared or disappeared since an earlier observation. We introduce STaR-VL, a three-stage approach to visual-temporal memory that keeps the vision-language backbone frozen. Using low-rank adaptation (LoRA), we train separate adapters for single-frame perception, recurrent memory updates from symbolic observations, and reasoning over image sequences. Each stage combines supervised fine-tuning with reinforcement learning using a reward tailored to that stage. On SpaMEM, a benchmark of changing indoor scenes, STaR-VL outperforms joint rank-48 LoRA on all 13 backbones tested (2B-32B) when both methods train on the same houses. On Qwen2.5-VL-3B, the visual-history score (V-score) rises from 40.80 to 47.60. Detecting object additions and removals accounts for most of this gain, and the advantage on both tasks persists on two additional sets of held-out houses. At 32B, STaR-VL gains 7.4 points over joint LoRA with visual histories and 4.7 with symbolic histories. Beyond SpaMEM, the 3B and 7B models improve over their unadapted backbones on three of four benchmarks, with gains of 12.9 and 13.1 points on VSI-Bench, respectively.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.44164v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.44164v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.42317v1" target="_blank" rel="noopener">Certified Edits: Automatic Shortcut Edits with a Per-Class Label Test</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-25</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Ohio State</span>
+          <span class="arxiv-id">arXiv:2612.42317v1</span>
+        </div>
+        <p class="authors">Ali Alavi</p>
+        <p class="abstract">Image classifiers can rely on shortcuts, such as the background, and fail where the shortcut does not hold. Image editors can remove a shortcut from training data, but an edit can also change the class. Confidence filters do not bound how often this happens. In Certified Edits, a generator writes edit instructions from image captions, and each instruction names the class to keep. A vision-language model checks sampled edits, and a sequential betting test certifies, per class, that it reads few label changes, or abstains. Only certified edits retrain the last layer, and no step reads group labels. On UrbanCars, a data set we had not used before, we preregistered the test. Without being told the shortcuts, the generator ranked the background first and nearby scene objects second. Certified edits raised worst-group accuracy over the baseline, a tuned last layer without edits, as much as hand-written edits did. Post hoc, the same setup gave the same result on Waterbirds. On CelebA, they only equalled the baseline, and hand-written edits were better. On MetaShift, no method clearly beat the baseline. Unchecked class flips beat the certified edits only on UrbanCars. Last layers trained on validation images were strong where those images are balanced in the shortcut. In every preregistered test, certified mixtures held no planted label-changing edit.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.42317v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.42317v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-28.html">&larr; 2026-12-28</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-29 07:57 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
