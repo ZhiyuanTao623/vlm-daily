@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM Daily — 2026-12-30</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">VLM Daily</a></h1>
+    <p class="subtitle">Daily Vision-Language Model papers from arXiv</p>
+  </header>
+  <main>
+    <div class="day-head">
+      <h2 class="day-title">2026-12-30</h2>
+      <p class="count">6 papers</p>
+      <p><a href="index.html">&larr; All days</a></p>
+    </div>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.47136v1" target="_blank" rel="noopener">Grounding Video Understanding in 4D Motion Evidence</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-29</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UIUC</span>
+          <span class="arxiv-id">arXiv:2612.47136v1</span>
+        </div>
+        <p class="authors">Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian, Jiarui Yao, Hui Ren, Heng Ji</p>
+        <p class="abstract">Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences support measuring the motion of these objects and how it changes over the video. We further incorporate camera motion and organize these complementary observations into query-grounded motion evidence. By connecting geometric measurements to the objects and events in the question, this evidence provides VLMs with an explicit basis for motion reasoning alongside the video&#x27;s visual context. Experiments across five video benchmarks and five VLMs demonstrate substantial gains in motion understanding and reasoning, outperforming visual prompting and supervised fine-tuning on average. Averaged over these models, accuracy increases from 31.27% to 40.15% on TOMATO, and macro AP on CameraBench increases from 33.70% to 60.21%. Further analyses show that explicit directional meaning and quantitative magnitude are complementary, highlighting the importance of how geometric information is organized for language-based reasoning. The project page is available at https://xuejunzhang2002.github.io/4d-motion-evidence/</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.47136v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.47136v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.46362v1" target="_blank" rel="noopener">Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-29</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">UC Berkeley</span>
+          <span class="arxiv-id">arXiv:2612.46362v1</span>
+        </div>
+        <p class="authors">Anya Ji, Akshit Bhalla, Fabian Caba Heilbron, Alane Suhr, Zhihong Ding, Luis Figueroa</p>
+        <p class="abstract">In instruction-guided image editing, users&#x27; requests are often underspecified, leaving editing models to make assumptions that may not align with users&#x27; intentions. We train a proactive image editing agent that, when presented with underspecified edit requests, formulates clarification questions to elicit a user&#x27;s hidden intents before an edit is executed, ultimately resulting in edits that better align with what the user has in mind. We introduce the ClearEdit dataset, comprising 31,869 clarification questions across 9,846 image editing tasks. To construct the dataset, we compare edits from five image editing models given the same request and use their diverging editing choices to identify potentially unresolved decisions for clarification. We use ClearEdit to train a clarification agent for image editing, ClarA, through supervised fine-tuning and reinforcement learning with GRPO. ClarA achieves an F1 score of 0.74 in clarification question generation, compared to 0.43 on average across six state-of-the-art vision-language models (VLMs), with precision and recall measured against the dataset&#x27;s clarification questions. ClarA also learns when to ask a clarification question, asking on 96% of ambiguous requests but only 14% of fully specified ones. Furthermore, incorporating ClarA&#x27;s clarifications improves downstream image editing, achieving 83% of hidden user intents compared to 57% from editing without clarifications.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.46362v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.46362v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.46155v1" target="_blank" rel="noopener">Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-29</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">MIT</span>
+          <span class="arxiv-id">arXiv:2612.46155v1</span>
+        </div>
+        <p class="authors">Yecheng Wu, Song Han, Han Cai</p>
+        <p class="abstract">Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image content. We build a roadmap for improving their accuracy and efficiency with on-policy distillation (OPD), comparing candidate supervision signals and their combination under matched training. First, accuracy benefits from supervision that captures differences in visual understanding, whereas pairs of models before and after post-training mostly reflect changes in textual reasoning and often fail to improve visual performance. Second, visual reasoning contains repeated checks of uncertain image content and is more compressible than text-only reasoning, with smaller accuracy losses under the same concise-instruction training recipe. Third, unlike in the text recipe, the visual accuracy signal concentrates in the opening of the trace, where the model reads the image, while the efficiency signal is spread more evenly. Joint training retains most of the benefits of each signal. These findings lead to Lightning Vision, an OPD recipe that jointly distills the visual accuracy and efficiency signals. Across six students and five benchmarks, this recipe improves average accuracy by 1.54 percentage points and reduces generated tokens by 21.2% relative to the starting models. Compared with other post-training methods, it achieves state-of-the-art trade-offs between accuracy and response length.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.46155v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.46155v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.45335v1" target="_blank" rel="noopener">Probabilistic Reasoning Over Visual Evidence for Compositional VQA</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-28</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">Purdue</span>
+          <span class="arxiv-id">arXiv:2612.45335v1</span>
+        </div>
+        <p class="authors">Maxwell Nickell, Zhi Tu, Jimson Huang, Tianyi Zhang</p>
+        <p class="abstract">Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional visual question answering that adaptively collects uncertain visual evidence. PROVE preserves perception uncertainty with calibrated probabilistic logic facts that define a Bayesian network, then answers the query by exact inference with ProbLog. Under matched components on five benchmarks, PROVE outperforms the best of six training-free compositional methods by up to 21.2 points and improves over the non-thinking VLMs it is built on by up to 34.6 points. A deterministic ablation that rounds each perception to true or false shows that preserving uncertainty adds up to 6.8 points, with the gain rising to 8.3 points on questions with the most borderline perceptions. PROVE also inherits gains in LLM reasoning, as thinking mode alone adds up to 26.0 points.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.45335v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.45335v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.45136v1" target="_blank" rel="noopener">Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-28</span>
+          <span class="cat">cs.CV</span>
+          <span class="school">University of Maryland</span><span class="school">Rice</span><span class="school">University of Rochester</span>
+          <span class="arxiv-id">arXiv:2612.45136v1</span>
+        </div>
+        <p class="authors">Tianyi Xiong, Chenxi Liu, Chunyuan Deng, Jinfa Huang, Kaiyu Zhang, Xiaofang Wang, Ramani Duraiswami, Xiaoyu Sun et al.</p>
+        <p class="abstract">Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal preference data. Building on SVG programs that render directly into images while exposing visual attributes as editable structure, Code2Pref derives executable constraints from a prompt, generates preference pairs through controlled edits of a program or constraint-based ranking of independent samples, and screens the pairs through code and visual checks. The code-level differences further supervise the reward model&#x27;s reasoning during training. Experiments show that code-constructed preferences transfer to general visual domains: (1) as an evaluator, Code2Pref improves the overall accuracy of two VLM backbones across five preference benchmarks, outperforming counterparts trained on human preference data and matching or surpassing leading open-source generative reward models; and (2) as an RL reward, it consistently improves a diffusion model in text-to-image generation.</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.45136v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.45136v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+      <article class="card">
+        <h2><a href="https://arxiv.org/abs/2612.45089v1" target="_blank" rel="noopener">SIQ2-Long: Evaluating Evidence Retrieval for Long-Horizon Social Reasoning</a></h2>
+        <div class="meta">
+          <span class="date">2026-12-28</span>
+          <span class="cat">cs.AI</span>
+          <span class="school">MIT</span>
+          <span class="arxiv-id">arXiv:2612.45089v1</span>
+        </div>
+        <p class="authors">Tom Cohen, Sheer Karny, Yasith Samaradivakara</p>
+        <p class="abstract">Vision-language models (VLMs) have made significant progress in social reasoning, with open-source models exceeding 70% accuracy on Social-IQ 2.0. Yet these benchmarks offer models a considerable advantage: they are told, implicitly, where to look. In realistic social interactions, the evidence needed to answer a question may be buried within a much longer sequence of events. Can models find it? We first evaluate five frontier VLMs on progressively longer video inputs. Extending Social-IQ 2.0 clips from 1 minute to 5-10 minutes reduces question-answering accuracy by up to 15.6 percentage points, motivating the need for evidence retrieval. We introduce SIQ2-Long, a long-form extension of Social-IQ 2.0 that tests both evidence retrieval and video QA. We find that vision-language encoders struggle to distinguish the relevant one-minute clip from neighboring segments of the same video, despite performing substantially better when competing segments come from other videos. We then train a residual adapter with a contrastive objective to align questions and their answer options with the corresponding clips. Retrieval accuracy improves by up to 21.7 percentage points. Yet replacing the question with an unrelated one preserves most of this gain, suggesting that what the adapter learns is more structural than inferential: which clips tend (or tend not) to be evidence, rather than which clip answers the question. Despite substantial gains in retrieval accuracy, downstream question answering improves only modestly, suggesting that neighboring clips often provide sufficient context to answer the question. Together, our findings highlight two challenges in long-horizon social reasoning: identifying relevant evidence within a video and determining when its precise localization matters. Code and dataset construction scripts are available at https://github.com/tomcohen13/siq2long</p>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.45089v1" target="_blank" rel="noopener">[abs]</a>
+          <a href="https://arxiv.org/pdf/2612.45089v1" target="_blank" rel="noopener">[pdf]</a>
+        </div>
+      </article>
+    <nav class="day-nav"><a class="prev" href="2026-12-29.html">&larr; 2026-12-29</a></nav>
+  </main>
+  <footer>
+    <p>Generated 2026-12-30 07:44 UTC ·
+       Source: <a href="https://arxiv.org/" target="_blank" rel="noopener">arXiv</a></p>
+  </footer>
+</body>
+</html>
